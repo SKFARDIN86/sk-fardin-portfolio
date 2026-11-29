@@ -131,7 +131,7 @@ const portfolioData = {
       id: "01",
       title: "Smart Blind Navigation Cane",
       category: "Hardware / IoT / Assistive Technology",
-      status: "Ongoing Project",
+      status: "Completed",
       image: "/blindstick.jpeg",
       videoEmbed: "https://drive.google.com/file/d/1ojR5dODJgyG9dCc3s5fPaBLTPavHcVyN/preview",
       description:
@@ -149,7 +149,7 @@ const portfolioData = {
         "Downward obstacle detection",
         "Water detection",
         "Navigation assistance",
-        "Emergency alert concept"
+        "Emergency alert system"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
       accentGradient: "from-purple-600/30 via-indigo-900/20 to-[#11111A]"
@@ -270,7 +270,7 @@ const portfolioData = {
       organization: "Independent / Academic Exploration",
       description:
         "Integrating ESP32 microcontrollers with ultrasonic, MPU9250, GPS, IR, and water sensors for assistive navigation concepts.",
-      editableNote: "Ongoing Development"
+      editableNote: "Completed Prototype"
     },
     {
       type: "Creative Channel",
