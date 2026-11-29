@@ -352,7 +352,7 @@ const CreativeArtVisual = ({ item }) => {
         <div className="absolute inset-4 border border-purple-400/20 pointer-events-none flex flex-col justify-between p-3">
           <div className="flex justify-between text-[10px] font-mono text-purple-300/60">
             <span>REC ● 24FPS</span>
-            <span>35MM ANAMORPHIC</span>
+            <span className="pr-24">35MM ANAMORPHIC</span>
           </div>
           <div className="self-center w-20 h-20 rounded-full border border-dashed border-purple-400/40 flex items-center justify-center">
             <div className="w-2 h-2 rounded-full bg-purple-400" />
