@@ -305,7 +305,7 @@ const CreativeArtVisual = ({ item }) => {
           src={item.image}
           alt={item.title}
           onError={() => setImgFailed(true)}
-          className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+          className="w-full h-full object-contain bg-[#08080D] p-2"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-transparent to-black/20 opacity-70" />
       </div>
@@ -1018,7 +1018,7 @@ export default function App() {
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="h-80 sm:h-96">
+            <div className="h-[65vh] max-h-[600px] bg-[#08080D]">
               <CreativeArtVisual item={activePreview} />
             </div>
             <div className="p-6">
