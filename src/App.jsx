@@ -37,9 +37,14 @@ const Linkedin = ({ className = "w-5 h-5" }) => (
   </svg>
 );
 
+const YoutubeIcon = ({ className = "w-5 h-5" }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+  </svg>
+);
+
 // ============================================================================
 // EDITABLE PORTFOLIO DATA CONFIGURATION
-// Edit your personal details, projects, skills, and placeholder links here.
 // ============================================================================
 const portfolioData = {
   personal: {
@@ -48,6 +53,7 @@ const portfolioData = {
     tagline: "Building ideas into reality.",
     finalTagline: "Building ideas into reality — one project at a time.",
     title: "Computer Science Student | Technology Enthusiast | Creative Explorer",
+    profileImage: "/profile.jpg",
     typingRoles: [
       "Computer Science Student",
       "Technology Enthusiast",
@@ -62,6 +68,8 @@ const portfolioData = {
     github: "https://github.com/SKFARDIN86",
     githubUsername: "SKFARDIN86",
     linkedin: "https://www.linkedin.com/in/sk-fardin-a646133bb/",
+    youtube: "https://youtube.com/@redtemp?si=jYG5IIOHdwVmNnu2",
+    youtubeHandle: "@redtemp",
     aboutParagraphs: [
       "Hi, I'm SK Fardin, a Computer Science and Engineering student at Adamas University, India.",
       "I'm passionate about exploring technology, building software, and turning creative ideas into practical projects. My interests include programming, artificial intelligence, cybersecurity, web development, and hardware-based innovation.",
@@ -133,7 +141,6 @@ const portfolioData = {
         "Emergency alert concept"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      isPlaceholderRepo: true,
       accentGradient: "from-purple-600/30 via-indigo-900/20 to-[#11111A]"
     },
     {
@@ -150,7 +157,6 @@ const portfolioData = {
         "Responsive interface prototyping"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      isPlaceholderRepo: true,
       accentGradient: "from-violet-600/30 via-fuchsia-900/20 to-[#11111A]"
     },
     {
@@ -167,7 +173,6 @@ const portfolioData = {
         "Minimal and cozy user interface"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      isPlaceholderRepo: true,
       accentGradient: "from-indigo-600/30 via-purple-900/20 to-[#11111A]"
     },
     {
@@ -184,46 +189,51 @@ const portfolioData = {
         "Modular AI API integration"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      isPlaceholderRepo: true,
       accentGradient: "from-purple-500/30 via-slate-900/40 to-[#11111A]"
     }
   ],
 
   creativeLab: [
     {
+      id: "art-02",
+      title: "Unreal Engine Atmospheric Environment",
+      tag: "Unreal Engine • Featured Render",
+      description:
+        "Volumetric desert haze, futuristic monolithic structures, and moody amber lighting composed and rendered in Unreal Engine.",
+      aspect: "lg:col-span-7",
+      image: "/unreal-render.png",
+      visualTheme: "unreal"
+    },
+    {
       id: "art-01",
       title: "Blender 3D Modeling & Renders",
       tag: "Blender 3D",
       description:
-        "Hard-surface modeling, lighting studies, and atmospheric render experiments crafted in Blender. [Replace with your actual render]",
-      aspect: "lg:col-span-7",
-      visualTheme: "blender"
-    },
-    {
-      id: "art-02",
-      title: "Unreal Engine Environments",
-      tag: "Unreal Engine",
-      description:
-        "Real-time 3D environment design, moody volumetric lighting, and interactive scene exploration. [Replace with your actual scene]",
+        "Hard-surface modeling, lighting studies, and atmospheric render experiments crafted in Blender. [Add your render image in public/]",
       aspect: "lg:col-span-5",
-      visualTheme: "unreal"
+      image: null,
+      visualTheme: "blender"
     },
     {
       id: "art-03",
       title: "Cinematic Compositions",
       tag: "3D Environment & Cinematography",
       description:
-        "Camera framing, depth-of-field tests, and futuristic cyber-inspired visual storytelling. [Replace with your actual artwork]",
+        "Camera framing, depth-of-field tests, and futuristic cyber-inspired visual storytelling.",
       aspect: "lg:col-span-5",
+      image: null,
       visualTheme: "cinema"
     },
     {
       id: "art-04",
-      title: "Video Editing & Gaming Content",
-      tag: "Post-Production & Gaming",
+      title: "Video Editing & YouTube Content (@redtemp)",
+      tag: "Post-Production & Gaming Channel",
       description:
-        "Paced cuts, color grading, sound design, and creative gaming edits combining visual rhythm with storytelling. [Replace with your media]",
+        "Paced cuts, color grading, sound design, and gaming & creative edits published on my YouTube channel (@redtemp).",
       aspect: "lg:col-span-7",
+      image: null,
+      link: "https://youtube.com/@redtemp?si=jYG5IIOHdwVmNnu2",
+      linkLabel: "Visit YouTube Channel",
       visualTheme: "video"
     }
   ],
@@ -246,31 +256,47 @@ const portfolioData = {
       editableNote: "Ongoing Development"
     },
     {
-      type: "Certifications",
-      title: "Certifications & Verified Courses",
-      organization: "Editable Placeholder Card",
+      type: "Creative Channel",
+      title: "YouTube Content Creation (@redtemp)",
+      organization: "youtube.com/@redtemp",
       description:
-        "Space reserved for verified technical certifications in Programming, Cybersecurity, AI, or Web Development.",
-      editableNote: "Editable Slot"
+        "Creating and sharing gaming edits, visual experiments, and creative video content on YouTube.",
+      editableNote: "Active Channel"
     },
     {
-      type: "Workshops & Learning",
-      title: "Workshops & Technical Events",
+      type: "Certifications & Workshops",
+      title: "Technical Certifications & Workshops",
       organization: "Editable Placeholder Card",
       description:
-        "Space reserved for university workshops, developer bootcamps, and hands-on engineering seminars.",
+        "Space reserved for verified technical certifications, university workshops, and developer bootcamps.",
       editableNote: "Editable Slot"
     }
   ]
 };
 
 // ============================================================================
-// CUSTOM SVG ARTWORK PLACEHOLDERS FOR CREATIVE LAB
+// CREATIVE LAB VISUAL RENDERER (REAL IMAGE OR PLACEHOLDER)
 // ============================================================================
-const CreativeArtPlaceholder = ({ theme }) => {
-  if (theme === "blender") {
+const CreativeArtVisual = ({ item }) => {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  if (item.image && !imgFailed) {
     return (
-      <div className="relative w-full h-full min-h-[260px] bg-gradient-to-br from-[#161229] via-[#0d0b18] to-[#1e1338] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden">
+        <img
+          src={item.image}
+          alt={item.title}
+          onError={() => setImgFailed(true)}
+          className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-transparent to-black/20 opacity-70" />
+      </div>
+    );
+  }
+
+  if (item.visualTheme === "blender") {
+    return (
+      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#161229] via-[#0d0b18] to-[#1e1338] flex items-center justify-center overflow-hidden">
         <div
           className="absolute inset-0 opacity-25"
           style={{
@@ -281,38 +307,20 @@ const CreativeArtPlaceholder = ({ theme }) => {
           }}
         />
         <div className="relative z-10 flex flex-col items-center">
-          <div className="w-28 h-28 rounded-2xl border border-purple-400/40 bg-purple-500/10 backdrop-blur-md rotate-12 flex items-center justify-center shadow-[0_0_50px_rgba(139,92,246,0.3)] group-hover:rotate-45 transition-transform duration-700">
-            <div className="w-16 h-16 rounded-xl border border-purple-300/60 bg-gradient-to-tr from-purple-600/40 to-fuchsia-400/20 -rotate-12" />
+          <div className="w-24 h-24 rounded-2xl border border-purple-400/40 bg-purple-500/10 backdrop-blur-md rotate-12 flex items-center justify-center shadow-[0_0_50px_rgba(139,92,246,0.3)] group-hover:rotate-45 transition-transform duration-700">
+            <div className="w-14 h-14 rounded-xl border border-purple-300/60 bg-gradient-to-tr from-purple-600/40 to-fuchsia-400/20 -rotate-12" />
           </div>
           <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-purple-300/80 bg-black/50 px-3 py-1 rounded-full border border-purple-500/30">
-            Blender Render Slot • 16:9 Artwork Placeholder
+            Blender Render Slot • Placeholder
           </span>
         </div>
       </div>
     );
   }
 
-  if (theme === "unreal") {
+  if (item.visualTheme === "cinema") {
     return (
-      <div className="relative w-full h-full min-h-[260px] bg-gradient-to-t from-[#090910] via-[#17112b] to-[#261747] flex items-center justify-center overflow-hidden">
-        <div className="absolute -top-12 w-56 h-56 rounded-full bg-purple-500/20 blur-3xl" />
-        <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-[#08080D] to-transparent" />
-        <svg viewBox="0 0 400 200" className="w-full h-full opacity-50">
-          <polygon points="0,200 90,95 180,200" fill="#1e1636" />
-          <polygon points="120,200 230,70 340,200" fill="#2b1e4d" />
-          <polygon points="240,200 330,110 400,200" fill="#17112b" />
-          <circle cx="230" cy="52" r="18" fill="rgba(167,139,250,0.35)" />
-        </svg>
-        <span className="absolute bottom-4 text-[11px] font-mono tracking-widest uppercase text-purple-300/80 bg-black/60 px-3 py-1 rounded-full border border-purple-500/30">
-          Unreal Engine Scene • Placeholder
-        </span>
-      </div>
-    );
-  }
-
-  if (theme === "cinema") {
-    return (
-      <div className="relative w-full h-full min-h-[260px] bg-gradient-to-br from-[#0c0c14] via-[#18122b] to-[#0f0d1a] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#0c0c14] via-[#18122b] to-[#0f0d1a] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-4 border border-purple-400/20 pointer-events-none flex flex-col justify-between p-3">
           <div className="flex justify-between text-[10px] font-mono text-purple-300/60">
             <span>REC ● 24FPS</span>
@@ -331,8 +339,8 @@ const CreativeArtPlaceholder = ({ theme }) => {
   }
 
   return (
-    <div className="relative w-full h-full min-h-[260px] bg-gradient-to-r from-[#110e1f] via-[#1b1333] to-[#0e0c18] flex flex-col items-center justify-center p-6 overflow-hidden">
-      <div className="w-full max-w-md space-y-2.5 opacity-80">
+    <div className="relative w-full h-full min-h-[280px] bg-gradient-to-r from-[#110e1f] via-[#1b1333] to-[#0e0c18] flex flex-col items-center justify-center p-6 overflow-hidden">
+      <div className="w-full max-w-md space-y-2.5 opacity-85">
         <div className="flex items-center gap-2">
           <span className="text-[10px] font-mono text-purple-400 w-10">V2</span>
           <div className="h-5 flex-1 rounded bg-purple-500/20 border border-purple-400/40 flex items-center px-2 text-[10px] font-mono text-purple-200">
@@ -342,7 +350,7 @@ const CreativeArtPlaceholder = ({ theme }) => {
         <div className="flex items-center gap-2">
           <span className="text-[10px] font-mono text-purple-400 w-10">V1</span>
           <div className="h-6 w-2/3 rounded bg-indigo-500/25 border border-indigo-400/40 flex items-center px-2 text-[10px] font-mono text-indigo-200">
-            GAMEPLAY_MONTAGE_CUT.MP4
+            YOUTUBE_REDTEMP_EDIT.MP4
           </div>
           <div className="h-6 flex-1 rounded bg-fuchsia-500/20 border border-fuchsia-400/40" />
         </div>
@@ -354,7 +362,7 @@ const CreativeArtPlaceholder = ({ theme }) => {
         </div>
       </div>
       <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-purple-300/80 bg-black/50 px-3 py-1 rounded-full border border-purple-500/30">
-        Video & Gaming Showcase • Placeholder
+        YouTube Channel • @redtemp
       </span>
     </div>
   );
@@ -371,6 +379,7 @@ export default function App() {
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
   const [activePreview, setActivePreview] = useState(null);
+  const [profileImgError, setProfileImgError] = useState(false);
   const [contactState, setContactState] = useState({
     name: "",
     email: "",
@@ -378,14 +387,12 @@ export default function App() {
     submitted: false
   });
 
-  // Navbar scroll detection
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 30);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Subtle desktop cursor glow
   useEffect(() => {
     const handleMouseMove = (e) => {
       setMousePos({ x: e.clientX, y: e.clientY });
@@ -394,7 +401,6 @@ export default function App() {
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, []);
 
-  // Typing animation for hero roles
   useEffect(() => {
     const currentRole = portfolioData.personal.typingRoles[roleIndex];
     const typingSpeed = isDeleting ? 45 : 85;
@@ -510,7 +516,7 @@ export default function App() {
           </nav>
 
           {/* Desktop Social Quick Actions */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden md:flex items-center gap-2.5">
             <a
               href={portfolioData.personal.github}
               target="_blank"
@@ -528,6 +534,15 @@ export default function App() {
               className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 hover:shadow-[0_0_15px_rgba(139,92,246,0.25)] transition-all"
             >
               <Linkedin className="w-4 h-4" />
+            </a>
+            <a
+              href={portfolioData.personal.youtube}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube Channel"
+              className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 hover:shadow-[0_0_15px_rgba(139,92,246,0.25)] transition-all"
+            >
+              <YoutubeIcon className="w-4 h-4" />
             </a>
           </div>
 
@@ -559,7 +574,7 @@ export default function App() {
                 href={portfolioData.personal.github}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 text-xs text-[#A78BFA]"
+                className="flex items-center gap-1.5 text-xs text-[#A78BFA]"
               >
                 <Github className="w-4 h-4" /> GitHub
               </a>
@@ -567,9 +582,17 @@ export default function App() {
                 href={portfolioData.personal.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 text-xs text-[#A78BFA]"
+                className="flex items-center gap-1.5 text-xs text-[#A78BFA]"
               >
                 <Linkedin className="w-4 h-4" /> LinkedIn
+              </a>
+              <a
+                href={portfolioData.personal.youtube}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-1.5 text-xs text-[#A78BFA]"
+              >
+                <YoutubeIcon className="w-4 h-4" /> YouTube
               </a>
             </div>
           </div>
@@ -657,6 +680,15 @@ export default function App() {
                   >
                     <Linkedin className="w-5 h-5" />
                   </a>
+                  <a
+                    href={portfolioData.personal.youtube}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="YouTube"
+                    className="p-3 rounded-xl bg-[#11111A] border border-white/10 hover:border-[#8B5CF6]/60 text-[#A1A1AA] hover:text-white transition-all"
+                  >
+                    <YoutubeIcon className="w-5 h-5" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -664,7 +696,6 @@ export default function App() {
             {/* Right Column: Developer Identity HUD Visual */}
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl bg-[#11111A]/80 backdrop-blur-xl border border-[#8B5CF6]/30 p-6 shadow-[0_0_60px_rgba(139,92,246,0.16)]">
-                {/* Decorative top terminal bar */}
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-white/10">
                   <div className="flex items-center gap-2">
                     <span className="w-3 h-3 rounded-full bg-purple-500/60" />
@@ -676,7 +707,6 @@ export default function App() {
                   </span>
                 </div>
 
-                {/* Code-inspired identity spec */}
                 <div className="font-mono text-xs sm:text-sm space-y-2.5 leading-relaxed">
                   <p className="text-zinc-500">// Core Developer Profile</p>
                   <p>
@@ -709,7 +739,6 @@ export default function App() {
                   <p>{"};"}</p>
                 </div>
 
-                {/* Mini Domain Badges */}
                 <div className="mt-6 pt-5 border-t border-white/10 grid grid-cols-2 gap-3">
                   <div className="p-3 rounded-xl bg-[#08080D]/80 border border-white/5 flex items-center gap-2.5">
                     <Cpu className="w-4 h-4 text-[#8B5CF6] shrink-0" />
@@ -724,7 +753,6 @@ export default function App() {
             </div>
           </div>
 
-          {/* Scroll Indicator */}
           <div className="mt-16 flex justify-center">
             <a
               href="#about"
@@ -738,7 +766,7 @@ export default function App() {
         </section>
 
         {/* ====================================================================
-            ABOUT SECTION
+            ABOUT SECTION WITH YOUR PROFILE PHOTO
         ==================================================================== */}
         <section id="about" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
@@ -784,70 +812,87 @@ export default function App() {
               </div>
             </div>
 
-            {/* Profile Card */}
-            <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#151522] to-[#11111A] border border-[#8B5CF6]/35 p-6 sm:p-8 shadow-[0_0_45px_rgba(139,92,246,0.12)]">
-              <div className="flex items-center gap-4 pb-6 border-b border-white/10">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#8B5CF6] to-indigo-900 flex items-center justify-center text-2xl font-bold text-white shadow-[0_0_25px_rgba(139,92,246,0.45)]">
-                  SF
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-white">
-                    {portfolioData.personal.name}
-                  </h3>
-                  <p className="text-xs text-[#A78BFA] font-medium mt-0.5">
-                    B.Tech CSE Undergraduate
-                  </p>
-                  <p className="text-xs text-[#A1A1AA] flex items-center gap-1 mt-1">
-                    <MapPin className="w-3.5 h-3.5 text-[#8B5CF6]" />
-                    {portfolioData.personal.location}
-                  </p>
-                </div>
-              </div>
-
-              <div className="py-5 space-y-3.5 text-sm">
-                <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">University</span>
-                  <span className="text-white font-medium text-right">
-                    Adamas University
-                  </span>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">Program</span>
-                  <span className="text-white font-medium text-right">
-                    B.Tech in CSE
-                  </span>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">GitHub</span>
-                  <a
-                    href={portfolioData.personal.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-[#A78BFA] hover:underline font-mono text-xs"
-                  >
-                    @{portfolioData.personal.githubUsername}
-                  </a>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <span className="text-[#A1A1AA]">Focus</span>
-                  <span className="text-white font-medium text-right">
-                    Software, AI, IoT & 3D
-                  </span>
+            {/* Profile Card with Photo */}
+            <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#151522] to-[#11111A] border border-[#8B5CF6]/35 overflow-hidden shadow-[0_0_45px_rgba(139,92,246,0.14)]">
+              {/* Portrait Banner */}
+              <div className="relative h-72 w-full bg-[#08080D] overflow-hidden border-b border-white/10">
+                {!profileImgError ? (
+                  <img
+                    src={portfolioData.personal.profileImage}
+                    alt="SK Fardin"
+                    onError={() => setProfileImgError(true)}
+                    className="w-full h-full object-cover object-top"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#8B5CF6]/30 to-[#08080D]">
+                    <span className="text-4xl font-bold text-[#A78BFA]">SF</span>
+                  </div>
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-6 right-6 flex items-end justify-between">
+                  <div>
+                    <h3 className="text-2xl font-bold text-white drop-shadow">
+                      {portfolioData.personal.name}
+                    </h3>
+                    <p className="text-xs text-[#A78BFA] font-medium">
+                      B.Tech CSE Undergraduate
+                    </p>
+                  </div>
                 </div>
               </div>
 
-              <div className="pt-4 border-t border-white/10">
-                <p className="text-xs font-mono text-[#A1A1AA] mb-2">PHILOSOPHY</p>
-                <blockquote className="p-3.5 rounded-xl bg-[#08080D] border-l-2 border-[#8B5CF6] text-sm italic text-zinc-200">
-                  "{portfolioData.personal.tagline}"
-                </blockquote>
+              <div className="p-6 sm:p-7 space-y-4">
+                <div className="space-y-3 text-sm">
+                  <div className="flex justify-between gap-4">
+                    <span className="text-[#A1A1AA]">Location</span>
+                    <span className="text-white font-medium text-right flex items-center gap-1">
+                      <MapPin className="w-3.5 h-3.5 text-[#8B5CF6]" />
+                      Kolkata, India
+                    </span>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <span className="text-[#A1A1AA]">University</span>
+                    <span className="text-white font-medium text-right">
+                      Adamas University
+                    </span>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <span className="text-[#A1A1AA]">GitHub</span>
+                    <a
+                      href={portfolioData.personal.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#A78BFA] hover:underline font-mono text-xs"
+                    >
+                      @{portfolioData.personal.githubUsername}
+                    </a>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <span className="text-[#A1A1AA]">YouTube</span>
+                    <a
+                      href={portfolioData.personal.youtube}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#A78BFA] hover:underline font-mono text-xs"
+                    >
+                      {portfolioData.personal.youtubeHandle}
+                    </a>
+                  </div>
+                </div>
+
+                <div className="pt-4 border-t border-white/10">
+                  <p className="text-xs font-mono text-[#A1A1AA] mb-2">PHILOSOPHY</p>
+                  <blockquote className="p-3.5 rounded-xl bg-[#08080D] border-l-2 border-[#8B5CF6] text-sm italic text-zinc-200">
+                    "{portfolioData.personal.tagline}"
+                  </blockquote>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
         {/* ====================================================================
-            SKILLS SECTION (NO FAKE PERCENTAGES)
+            SKILLS SECTION
         ==================================================================== */}
         <section id="skills" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
@@ -916,7 +961,6 @@ export default function App() {
                 className="group rounded-2xl bg-[#11111A]/85 backdrop-blur-xl border border-white/10 hover:border-[#8B5CF6]/55 overflow-hidden transition-all duration-300 flex flex-col justify-between hover:shadow-[0_15px_45px_rgba(139,92,246,0.16)]"
               >
                 <div>
-                  {/* Visual Header Banner */}
                   <div
                     className={`relative h-48 bg-gradient-to-br ${project.accentGradient} p-6 flex flex-col justify-between border-b border-white/10 overflow-hidden`}
                   >
@@ -948,13 +992,11 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* Card Body */}
                   <div className="p-6 sm:p-7 space-y-5">
                     <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
                       {project.description}
                     </p>
 
-                    {/* Features / Scope */}
                     <div>
                       <h4 className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mb-2.5">
                         Key Focus & Features
@@ -972,7 +1014,6 @@ export default function App() {
                       </ul>
                     </div>
 
-                    {/* Tech Stack */}
                     <div>
                       <h4 className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mb-2.5">
                         Technologies & Components
@@ -991,7 +1032,6 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Card Footer */}
                 <div className="px-6 sm:px-7 py-4 bg-[#08080D]/60 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
                   <a
                     href={project.githubUrl}
@@ -1013,7 +1053,7 @@ export default function App() {
         </section>
 
         {/* ====================================================================
-            CREATIVE LAB SECTION (PROJECT 05 & VISUAL GALLERY)
+            CREATIVE LAB SECTION (WITH YOUR UNREAL ENGINE RENDER & YOUTUBE)
         ==================================================================== */}
         <section id="creative-lab" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -1032,26 +1072,23 @@ export default function App() {
             </p>
           </div>
 
-          {/* Bento Gallery Layout */}
           <div className="grid lg:grid-cols-12 gap-6">
             {portfolioData.creativeLab.map((item) => (
               <div
                 key={item.id}
                 className={`${item.aspect} group rounded-2xl bg-[#11111A] border border-[#8B5CF6]/25 hover:border-[#A78BFA]/70 overflow-hidden transition-all duration-300 flex flex-col justify-between shadow-[0_10px_35px_rgba(0,0,0,0.4)]`}
               >
-                {/* Large Artwork Preview Area */}
                 <div className="relative overflow-hidden border-b border-white/10">
-                  <CreativeArtPlaceholder theme={item.visualTheme} />
+                  <CreativeArtVisual item={item} />
                   <button
                     onClick={() => setActivePreview(item)}
                     className="absolute top-4 right-4 px-3 py-1.5 rounded-lg bg-black/70 hover:bg-[#8B5CF6] backdrop-blur-md border border-white/15 text-xs font-medium text-white flex items-center gap-1.5 transition-colors"
                   >
                     <Eye className="w-3.5 h-3.5" />
-                    <span>Preview Slot</span>
+                    <span>{item.image ? "Full View" : "Preview Slot"}</span>
                   </button>
                 </div>
 
-                {/* Caption Area */}
                 <div className="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
                     <span className="text-[11px] font-mono uppercase tracking-wider text-[#A78BFA]">
@@ -1063,13 +1100,24 @@ export default function App() {
                     <p className="text-xs sm:text-sm text-[#A1A1AA] mt-1.5 leading-relaxed">
                       {item.description}
                     </p>
+                    {item.link && (
+                      <a
+                        href={item.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#A78BFA] hover:text-white transition-colors"
+                      >
+                        <YoutubeIcon className="w-4 h-4 text-red-400" />
+                        <span>{item.linkLabel}</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
             ))}
           </div>
 
-          {/* Creative Focus Strip */}
           <div className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {[
               { icon: Box, label: "Blender 3D Modeling" },
@@ -1142,7 +1190,7 @@ export default function App() {
         </section>
 
         {/* ====================================================================
-            ACHIEVEMENTS, HACKATHONS & CERTIFICATIONS (EDITABLE)
+            ACHIEVEMENTS, HACKATHONS & CERTIFICATIONS
         ==================================================================== */}
         <section id="achievements" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
@@ -1195,7 +1243,6 @@ export default function App() {
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8">
-            {/* Direct Contact Channels */}
             <div className="lg:col-span-5 space-y-5">
               <div className="rounded-2xl bg-[#11111A]/85 border border-[#8B5CF6]/30 p-6 sm:p-8 space-y-6">
                 <div>
@@ -1255,11 +1302,27 @@ export default function App() {
                       </p>
                     </div>
                   </a>
+
+                  <a
+                    href={portfolioData.personal.youtube}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10 hover:border-[#8B5CF6]/60 transition-all group"
+                  >
+                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA] group-hover:bg-[#8B5CF6] group-hover:text-white transition-colors">
+                      <YoutubeIcon className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-mono text-[#A1A1AA]">YOUTUBE</p>
+                      <p className="text-sm text-white truncate">
+                        youtube.com/@redtemp
+                      </p>
+                    </div>
+                  </a>
                 </div>
               </div>
             </div>
 
-            {/* Frontend Contact Form UI */}
             <div className="lg:col-span-7 rounded-2xl bg-[#11111A]/85 border border-white/10 p-6 sm:p-8">
               <div className="flex items-center justify-between gap-2 mb-6">
                 <h3 className="text-lg font-bold text-white">Send a Message</h3>
@@ -1388,7 +1451,7 @@ export default function App() {
             </p>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3.5">
             <a
               href={portfolioData.personal.github}
               target="_blank"
@@ -1406,6 +1469,15 @@ export default function App() {
               className="p-2.5 rounded-lg bg-[#11111A] border border-white/10 hover:border-[#8B5CF6]/60 text-[#A1A1AA] hover:text-white transition-colors"
             >
               <Linkedin className="w-4 h-4" />
+            </a>
+            <a
+              href={portfolioData.personal.youtube}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube"
+              className="p-2.5 rounded-lg bg-[#11111A] border border-white/10 hover:border-[#8B5CF6]/60 text-[#A1A1AA] hover:text-white transition-colors"
+            >
+              <YoutubeIcon className="w-4 h-4" />
             </a>
             <a
               href={`mailto:${portfolioData.personal.email}`}
@@ -1432,7 +1504,7 @@ export default function App() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="max-w-2xl w-full rounded-2xl bg-[#11111A] border border-[#8B5CF6]/50 overflow-hidden shadow-[0_0_60px_rgba(139,92,246,0.3)]"
+            className="max-w-3xl w-full rounded-2xl bg-[#11111A] border border-[#8B5CF6]/50 overflow-hidden shadow-[0_0_60px_rgba(139,92,246,0.3)]"
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10">
               <span className="text-xs font-mono text-[#A78BFA]">
@@ -1445,8 +1517,8 @@ export default function App() {
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="h-72">
-              <CreativeArtPlaceholder theme={activePreview.visualTheme} />
+            <div className="h-80 sm:h-96">
+              <CreativeArtVisual item={activePreview} />
             </div>
             <div className="p-6">
               <h3 className="text-xl font-bold text-white">{activePreview.title}</h3>
