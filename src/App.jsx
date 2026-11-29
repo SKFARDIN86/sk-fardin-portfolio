@@ -815,13 +815,13 @@ export default function App() {
             {/* Profile Card with Photo */}
             <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#151522] to-[#11111A] border border-[#8B5CF6]/35 overflow-hidden shadow-[0_0_45px_rgba(139,92,246,0.14)]">
               {/* Portrait Banner */}
-              <div className="relative h-72 w-full bg-[#08080D] overflow-hidden border-b border-white/10">
+              <div className="relative h-80 w-full bg-[#08080D] overflow-hidden border-b border-white/10">
                 {!profileImgError ? (
                   <img
                     src={portfolioData.personal.profileImage}
                     alt="SK Fardin"
                     onError={() => setProfileImgError(true)}
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-[center_32%]"
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#8B5CF6]/30 to-[#08080D]">
