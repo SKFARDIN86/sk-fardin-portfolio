@@ -232,8 +232,7 @@ const portfolioData = {
       visualTheme: "blender"
     },
     {
-      id: "art-03",
-      title: "Cinematic Compositions",
+      id: "art-03", title: "Cinematic Compositions", videoSrc: "/cinema.mp4",
       tag: "3D Environment & Cinematography",
       description:
         "Camera framing, depth-of-field tests, and futuristic cyber-inspired visual storytelling.",
@@ -294,7 +293,7 @@ const portfolioData = {
 const CreativeArtVisual = ({ item }) => {
   const [imgFailed, setImgFailed] = useState(false);
 
-  if (item.videoEmbed) {
+  if (item.videoSrc) { return (<div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden"><video src={item.videoSrc} autoPlay loop muted playsInline controls className="w-full h-full object-cover" /></div>); } if (item.videoEmbed) {
     return (
       <div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden">
         <iframe
@@ -1050,4 +1049,5 @@ export default function App() {
     </div>
   );
 }
+
 
