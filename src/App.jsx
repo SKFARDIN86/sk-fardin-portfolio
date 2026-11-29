@@ -45,6 +45,14 @@ const YoutubeIcon = ({ className = "w-5 h-5" }) => (
   </svg>
 );
 
+const InstagramIcon = ({ className = "w-5 h-5" }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+  </svg>
+);
+
 const portfolioData = {
   personal: {
     name: "SK Fardin",
@@ -69,6 +77,8 @@ const portfolioData = {
     linkedin: "https://www.linkedin.com/in/sk-fardin-a646133bb/",
     youtube: "https://youtube.com/@redtemp?si=jYG5IIOHdwVmNnu2",
     youtubeHandle: "@redtemp",
+    instagram: "https://www.instagram.com/fard1n",
+    instagramHandle: "@fard1n",
     aboutParagraphs: [
       "Hi, I'm SK Fardin, a Computer Science and Engineering student at Adamas University, India.",
       "I'm passionate about exploring technology, building software, and turning creative ideas into practical projects. My interests include programming, artificial intelligence, cybersecurity, web development, and hardware-based innovation.",
@@ -536,6 +546,7 @@ export default function App() {
             <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" aria-label="YouTube" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all">
               <YoutubeIcon className="w-4 h-4" />
             </a>
+            <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all"><InstagramIcon className="w-4 h-4" /></a>
           </div>
 
           <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label="Toggle Menu" className="md:hidden p-2 rounded-lg bg-[#11111A] border border-[#8B5CF6]/30 text-white">
@@ -956,6 +967,14 @@ export default function App() {
                       <p className="text-sm text-white">youtube.com/@redtemp</p>
                     </div>
                   </a>
+
+                  <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10 hover:border-[#8B5CF6]/60 transition-all">
+                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><InstagramIcon className="w-4 h-4" /></div>
+                    <div>
+                      <p className="text-[11px] font-mono text-[#A1A1AA]">INSTAGRAM</p>
+                      <p className="text-sm text-white">instagram.com/fard1n</p>
+                    </div>
+                  </a>
                 </div>
               </div>
             </div>
@@ -1031,3 +1050,4 @@ export default function App() {
     </div>
   );
 }
+
