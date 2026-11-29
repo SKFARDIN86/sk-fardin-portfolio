@@ -53,7 +53,7 @@ const portfolioData = {
     tagline: "Building ideas into reality.",
     finalTagline: "Building ideas into reality — one project at a time.",
     title: "Computer Science Student | Technology Enthusiast | Creative Explorer",
-    profileImage: "/profile.jpg",
+    profileImage: "/bestpic.jpeg",
     typingRoles: [
       "Computer Science Student",
       "Technology Enthusiast",
@@ -201,7 +201,7 @@ const portfolioData = {
       description:
         "Volumetric desert haze, futuristic monolithic structures, and moody amber lighting composed and rendered in Unreal Engine.",
       aspect: "lg:col-span-7",
-      image: "/unreal-render.png",
+      image: "/unrealrender.png",
       visualTheme: "unreal"
     },
     {
