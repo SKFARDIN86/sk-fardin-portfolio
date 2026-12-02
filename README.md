@@ -1,16 +1,20 @@
-# React + Vite
+# SK Fardin — Developer & Creative Tech Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Live Portfolio: **[sk-fardin-portfolio.vercel.app](https://sk-fardin-portfolio.vercel.app)**
 
-Currently, two official plugins are available:
+## About Me
+I am **SK Fardin**, a B.Tech Computer Science and Engineering (Data Science) undergraduate at **Adamas University, Kolkata**. I build AI assistants, IoT hardware prototypes, interactive web applications, and 3D visual showcases.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Featured Projects
+- **JARVIS AI Core:** Voice-controlled, proactive personal desktop assistant powered by Google Gemini API with local OS automation.
+- **Smart Blind Stick:** Ultrasonic obstacle-detection assistive IoT hardware paired with a 3D Unreal Engine demonstration showcase.
+- **SecureX AI:** Flask-based automated SOC threat analysis and phishing risk scoring prototype.
 
-## React Compiler
+## Tech Stack
+- **Frontend & Web:** React, Vite, Tailwind CSS, HTML5/CSS3, JavaScript
+- **AI & Backend:** Python, Google Gemini SDK, Flask
+- **3D & Design:** Unreal Engine, Adobe After Effects, Photoshop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Connect
+- **GitHub:** [@SKFARDIN86](https://github.com/SKFARDIN86)
+- **YouTube / Instagram:** `@fard1n` | `@redtemp`
