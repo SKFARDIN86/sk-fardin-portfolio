@@ -576,12 +576,12 @@ export default function App() {
               </div>
 
               <div className="space-y-3">
-                <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08]">
+                <h1 className="font-display-block text-6xl sm:text-8xl lg:text-[7.2rem] uppercase">
                   <span className="bg-gradient-to-r from-white via-white to-[#E11D48] bg-clip-text text-transparent">
                     {portfolioData.personal.displayName}
                   </span>
                 </h1><svg className="w-48 sm:w-64 h-4 text-[#E11D48]/80 -mt-1" viewBox="0 0 240 16" fill="none"><path className="doodle-stroke" d="M3 11C55 3 115 15 175 6C202 3 222 8 237 10" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round"/></svg>
-                <p className="text-xl sm:text-2xl font-semibold text-[#E11D48]">"{portfolioData.personal.tagline}"</p>
+                <p className="font-sub-condensed text-2xl sm:text-3xl lg:text-4xl text-[#E11D48]">"{portfolioData.personal.tagline}"</p>
                 <p className="text-sm sm:text-base font-medium text-zinc-300">{portfolioData.personal.title}</p>
               </div>
 
@@ -643,7 +643,7 @@ export default function App() {
         <section id="about" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">01 // IDENTITY & VISION</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">About <span className="text-[#9E1428]">Me</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">About <span className="text-[#9E1428]">Me</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8 items-start">
@@ -702,7 +702,7 @@ export default function App() {
         <section id="skills" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">02 // TECHNICAL STACK & TOOLS</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Technologies & <span className="text-[#9E1428]">Creative Tools</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">Technologies & <span className="text-[#9E1428]">Creative Tools</span></h2>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -729,7 +729,7 @@ export default function App() {
         <section id="projects" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">03 // ENGINEERING & BUILDS</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Featured <span className="text-[#9E1428]">Projects</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">Featured <span className="text-[#9E1428]">Projects</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8">
@@ -837,7 +837,7 @@ export default function App() {
         <section id="creative-lab" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">04 // BEYOND CODE</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Creative <span className="text-[#9E1428]">Lab</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">Creative <span className="text-[#9E1428]">Lab</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-6">
@@ -871,7 +871,7 @@ export default function App() {
         <section id="education" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">05 // ACADEMIC BACKGROUND</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2"><span className="text-[#9E1428]">Education</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide"><span className="text-[#9E1428]">Education</span></h2>
           </div>
 
           <div className="relative pl-6 sm:pl-10 border-l-2 border-[#9E1428]/40 max-w-4xl">
@@ -897,7 +897,7 @@ export default function App() {
         <section id="achievements" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">06 // EXPERIENCE & GROWTH</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Hackathons, Milestones & <span className="text-[#9E1428]">Certifications</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">Hackathons, Milestones & <span className="text-[#9E1428]">Certifications</span></h2>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6">
@@ -919,7 +919,7 @@ export default function App() {
         <section id="contact" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
             <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">07 // CONNECT</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Get In <span className="text-[#9E1428]">Touch</span></h2>
+            <h2 className="font-sub-condensed text-4xl sm:text-5xl mt-2 tracking-wide">Get In <span className="text-[#9E1428]">Touch</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8">
