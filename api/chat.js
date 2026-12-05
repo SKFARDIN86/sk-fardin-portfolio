@@ -1,4 +1,4 @@
-﻿export default async function handler(req, res) {
+export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
   const apiKey = (process.env.GEMINI_API_KEY || "").trim();
   if (!apiKey) return res.status(500).json({ reply: "GEMINI_API_KEY is missing in Vercel!" });
@@ -11,7 +11,7 @@ Facts about SK Fardin:
 - Education: Pursuing B.Tech in Computer Science & Engineering (CSE) at Adamas University (focusing on C++, OOP, DSA, DBMS, Python, and AI systems).
 - Technical Skills: C++, Python, JavaScript, React, Tailwind CSS, HTML/CSS, Flask, Git/GitHub, Google Gemini API, IoT Hardware (ESP32, Arduino, ultrasonic sensors), and 3D Rendering (Unreal Engine & Blender).
 - Key Projects:
-  1. Ultrasonic Smart Blind Stick (ESP32 + ultrasonic obstacle detection hardware prototype).
+  1. Ultrasonic Smart Blind Stick (ESP32 + ultrasonic obstacle detection hardware prototype). (built collaboratively with his team)
   2. CozyNotes (minimalist productivity & note-taking web app).
   3. Jarvis-inspired Personal AI Assistant (Python + Gemini API automation for mobile & laptop workflows).
   4. SecureX AI (Python Flask threat analysis & forensic logging portal).
