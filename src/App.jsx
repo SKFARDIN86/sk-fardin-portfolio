@@ -4,9 +4,7 @@ import {
   ArrowUpRight,
   Globe,
   Mail,
-  Instagram,
-  Youtube,
-  Github,
+  Play, FolderGit2,
   Terminal,
   Cpu,
   Code2,
@@ -93,7 +91,7 @@ const tools = [
 const testimonials = [
   {
     quote:
-      "Fardin blends sharp engineering logic with cinematic visual presentation�turning complex AI and hardware concepts into polished products.",
+      "Fardin blends sharp engineering logic with cinematic visual presentationâ€”turning complex AI and hardware concepts into polished products.",
     author: "ACADEMIC TECH PANEL",
     role: "ADAMAS UNIVERSITY",
   },
@@ -130,7 +128,7 @@ export default function App() {
             AI DEVELOPER & CREATIVE TECH
           </span>
           <span className="hidden sm:inline text-[#B81D33] font-medium">
-            SK FARDIN � EDITION 2026
+            SK FARDIN â€” EDITION 2026
           </span>
           <a href="#projects" className="hover:text-[#D92B45] transition-colors">
             CREATIVE PORTFOLIO
@@ -437,7 +435,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex items-center gap-2.5 text-[#F2ECE9]/80 hover:text-[#D92B45]"
                 >
-                  <Github className="w-3.5 h-3.5 text-[#C9243B]" />
+                  <FolderGit2 className="w-3.5 h-3.5 text-[#C9243B]" />
                   <span>@SKFARDIN86</span>
                 </a>
                 <a
@@ -446,7 +444,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex items-center gap-2.5 text-[#F2ECE9]/80 hover:text-[#D92B45]"
                 >
-                  <Instagram className="w-3.5 h-3.5 text-[#C9243B]" />
+                  <ArrowUpRight className="w-3.5 h-3.5 text-[#C9243B]" />
                   <span>@FARD1N</span>
                 </a>
                 <a
@@ -455,7 +453,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex items-center gap-2.5 text-[#F2ECE9]/80 hover:text-[#D92B45]"
                 >
-                  <Youtube className="w-3.5 h-3.5 text-[#C9243B]" />
+                  <Play className="w-3.5 h-3.5 text-[#C9243B]" />
                   <span>@REDTEMP</span>
                 </a>
                 <div className="flex items-center gap-2.5 text-[#F2ECE9]/60">
@@ -478,7 +476,7 @@ export default function App() {
 
         {/* Bottom Bar */}
         <div className="text-center py-4 text-[10px] tracking-[0.25em] uppercase text-[#F2ECE9]/55">
-          THANK YOU FOR VISITING � <span className="text-[#C9243B]">SK FARDIN</span>
+          THANK YOU FOR VISITING â€” <span className="text-[#C9243B]">SK FARDIN</span>
         </div>
       </div>
 
