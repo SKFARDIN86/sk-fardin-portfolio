@@ -22,3 +22,10 @@
 .doodle-float-rev { animation: doodleFloat 8.5s ease-in-out infinite reverse; }
 .doodle-spin { animation: doodleSpinSlow 28s linear infinite; }
 .doodle-stroke { stroke-dasharray: 320; animation: doodleDraw 2.2s ease-out forwards; }
+
+@keyframes botFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+@keyframes botBlink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes botPing { 0% { transform: scale(0.9); opacity: 0.9; } 70% { transform: scale(1.7); opacity: 0; } 100% { opacity: 0; } }
+.bot-float { animation: botFloat 3.4s ease-in-out infinite; }
+.bot-eye { transform-origin: center; animation: botBlink 4s infinite; }
+.bot-ping { transform-origin: center; animation: botPing 2.2s ease-out infinite; }

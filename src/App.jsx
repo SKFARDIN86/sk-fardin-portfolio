@@ -1,3 +1,4 @@
+import MiniBot from "./MiniBot";
 import React, { useState, useEffect } from 'react';
 import {
   Mail,
@@ -1024,7 +1025,7 @@ export default function App() {
           </div>
           <p className="text-xs text-[#A1A1AA]">© {new Date().getFullYear()} SK Fardin. All rights reserved.</p>
         </div>
-      </footer>
+      </footer><MiniBot />
 
       {/* LIGHTBOX MODAL FOR PHOTO & GOOGLE DRIVE VIDEO */}
       {activePreview && (
