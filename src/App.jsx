@@ -654,14 +654,7 @@ export default function App() {
             </div>
 
             <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#120609] to-[#0A0406] border border-[#8A2BE2]/35 overflow-hidden">
-              <div className="relative h-80 w-full bg-[#030303] overflow-hidden border-b border-white/10">
-                {!profileImgError ? (
-                  <img
-                    src={portfolioData.personal.profileImage}
-                    alt="SK Fardin"
-                    onError={() => setProfileImgError(true)}
-                    className="w-full h-full object-cover object-[center_32%]"
-                  />
+              <div className="relative h-96 w-full bg-gradient-to-b from-[#161616] via-[#1E1E24] to-[#161616] overflow-hidden border-b border-white/10 flex items-end justify-center select-none group"><div aria-hidden="true" className="absolute inset-0 flex items-center justify-center pointer-events-none z-0"><span className="font-display-block text-[6.8rem] sm:text-[7.8rem] tracking-tighter text-[#8A2BE2] uppercase leading-none drop-shadow-[0_0_28px_rgba(138,43,226,0.45)] group-hover:scale-105 transition-transform duration-700">FARDIN</span></div><span className="absolute top-4 left-4 z-20 font-mono text-[10px] tracking-[0.22em] uppercase text-[#F4F6FC]/70">BUILDER // CREATOR</span><span className="absolute top-4 right-4 z-20 font-mono text-[10px] tracking-[0.22em] uppercase text-[#8A2BE2] font-semibold">KOLKATA, IN</span>{!profileImgError ? (<img src="/fardin-cutout.png" alt="SK Fardin" onError={() => setProfileImgError(true)} className="relative z-10 h-[92%] w-auto max-w-none object-contain object-bottom drop-shadow-[0_14px_28px_rgba(0,0,0,0.85)] group-hover:scale-[1.03] transition-transform duration-500" />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#8A2BE2]/30 to-[#030303]">
                     <span className="text-4xl font-bold text-[#8A2BE2]">SF</span>
