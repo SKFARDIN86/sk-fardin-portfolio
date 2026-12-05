@@ -404,7 +404,7 @@ export default function App() {
   const [isDeleting, setIsDeleting] = useState(false);
   const [activePreview, setActivePreview] = useState(null);
   const [profileImgError, setProfileImgError] = useState(false);
-  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copiedEmail, setCopiedEmail] = useState(false); useEffect(() => { const els = document.querySelectorAll("section:not(#hero)"); els.forEach((el) => el.classList.add("reveal-section")); const obs = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add("is-visible"); }); }, { threshold: 0.12 }); els.forEach((el) => obs.observe(el)); return () => obs.disconnect(); }, []);
   const [contactState, setContactState] = useState({
     name: "",
     email: "",
@@ -500,8 +500,8 @@ export default function App() {
             backgroundSize: "48px 48px"
           }}
         />
-        <div className="absolute top-[-10%] left-[10%] w-[420px] h-[420px] rounded-full bg-[#9E1428]/15 blur-[130px]" />
-        <div className="absolute bottom-[10%] right-[5%] w-[380px] h-[380px] rounded-full bg-[#E11D48]/10 blur-[140px]" />
+        <div className="absolute top-[-10%] left-[10%] w-[420px] h-[420px] rounded-full bg-[#9E1428]/15 blur-[130px] animate-pulse-glow" />
+        <div className="absolute bottom-[10%] right-[5%] w-[380px] h-[380px] rounded-full bg-[#E11D48]/10 blur-[140px] animate-pulse-glow" />
       </div>
 
       <header
@@ -607,7 +607,7 @@ export default function App() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative rounded-2xl bg-[#0A0406]/80 backdrop-blur-xl border border-[#9E1428]/30 p-6 shadow-[0_0_60px_rgba(158, 20, 40,0.16)]">
+              <div className="relative rounded-2xl bg-[#0A0406]/80 backdrop-blur-xl border border-[#9E1428]/30 p-6 shadow-[0_0_60px_rgba(158,20,40,0.22)] animate-float-slow">
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-white/10">
                   <div className="flex items-center gap-2">
                     <span className="w-3 h-3 rounded-full bg-rose-500/60" />
@@ -706,7 +706,7 @@ export default function App() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {portfolioData.skills.map((group) => (
-              <div key={group.category} className="rounded-2xl bg-[#0A0406]/80 border border-white/10 hover:border-[#9E1428]/50 p-6 transition-all">
+              <div key={group.category} className="rounded-2xl bg-[#0A0406]/80 border border-white/10 hover:border-[#9E1428]/60 hover:-translate-y-1.5 hover:shadow-[0_12px_35px_rgba(158,20,40,0.18)] p-6 transition-all duration-300">
                 <div className="flex items-center gap-3 mb-2">
                   <div className="p-2.5 rounded-xl bg-[#9E1428]/15 border border-[#9E1428]/30">{getSkillIcon(group.icon)}</div>
                   <div>
@@ -733,7 +733,7 @@ export default function App() {
 
           <div className="grid lg:grid-cols-2 gap-8">
             {portfolioData.projects.map((project) => (
-              <article key={project.id} className="group rounded-2xl bg-[#0A0406]/85 border border-white/10 hover:border-[#9E1428]/55 overflow-hidden transition-all flex flex-col justify-between">
+              <article key={project.id} className="group rounded-2xl bg-[#0A0406]/85 border border-white/10 hover:border-[#9E1428]/65 hover:-translate-y-1.5 hover:shadow-[0_16px_45px_rgba(158,20,40,0.22)] overflow-hidden transition-all duration-300 flex flex-col justify-between">
                 <div>
                   <div className={`relative ${project.image ? "h-64" : "h-48"} bg-gradient-to-br ${project.accentGradient} p-6 flex flex-col justify-between border-b border-white/10 overflow-hidden`}>
                     {project.image && (
