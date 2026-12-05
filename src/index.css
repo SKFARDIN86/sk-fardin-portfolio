@@ -3,8 +3,8 @@
 @layer base {
   body {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    background-color: #0D0C0C;
-    color: #E6DDD0;
+    background-color: #030303;
+    color: #F2ECE9;
     overflow-x: hidden;
   }
 }
@@ -17,6 +17,6 @@
   font-family: 'Pinyon Script', cursive;
 }
 
-.hairline-border {
-  border-color: rgba(230, 221, 208, 0.16);
+.maroon-border {
+  border-color: rgba(163, 22, 43, 0.34);
 }
