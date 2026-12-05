@@ -14,3 +14,11 @@
 .hero-stagger > *:nth-child(4) { animation-delay: 0.4s; }
 .hero-stagger > *:nth-child(5) { animation-delay: 0.52s; }
 .tilt-card { transform-style: preserve-3d; transition: transform 0.2s ease-out, border-color 0.3s ease, box-shadow 0.3s ease; will-change: transform; }
+
+@keyframes doodleFloat { 0%, 100% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+@keyframes doodleSpinSlow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@keyframes doodleDraw { 0% { stroke-dashoffset: 320; opacity: 0.2; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+.doodle-float { animation: doodleFloat 7s ease-in-out infinite; }
+.doodle-float-rev { animation: doodleFloat 8.5s ease-in-out infinite reverse; }
+.doodle-spin { animation: doodleSpinSlow 28s linear infinite; }
+.doodle-stroke { stroke-dasharray: 320; animation: doodleDraw 2.2s ease-out forwards; }

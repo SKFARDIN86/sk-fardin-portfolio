@@ -564,7 +564,7 @@ export default function App() {
         )}
       </header>
 
-      <main className="relative z-10">
+      <div className="pointer-events-none fixed inset-0 z-[1] overflow-hidden opacity-55"><svg className="doodle-float absolute top-28 right-[7%] w-16 h-16 text-[#E11D48]/35" viewBox="0 0 80 80" fill="none"><path className="doodle-stroke" d="M26 22L10 40L26 58M54 22L70 40L54 58M45 16L35 64" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></svg><svg className="doodle-float-rev absolute top-[38%] left-[3%] w-20 h-20 text-[#9E1428]/40" viewBox="0 0 100 100" fill="none"><path className="doodle-stroke" d="M18 55C18 30 45 20 62 35C78 49 66 76 44 74C28 72 24 52 38 43C50 35 64 46 58 58" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg><svg className="doodle-spin absolute top-[62%] right-[4%] w-14 h-14 text-[#E11D48]/30" viewBox="0 0 64 64" fill="none"><path d="M32 6L36 26L56 32L36 38L32 58L28 38L8 32L28 26L32 6Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg><svg className="doodle-float absolute bottom-24 left-[8%] w-20 h-20 text-[#E11D48]/30" viewBox="0 0 80 80" fill="none"><polygon points="40,10 66,25 66,55 40,70 14,55 14,25" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/><polyline points="14,25 40,40 66,25" stroke="currentColor" strokeWidth="1.6"/><line x1="40" y1="40" x2="40" y2="70" stroke="currentColor" strokeWidth="1.6"/></svg><svg className="doodle-float-rev absolute top-[18%] left-[44%] w-28 h-8 text-[#E11D48]/35 hidden md:block" viewBox="0 0 140 30" fill="none"><path className="doodle-stroke" d="M4 18C28 6 46 26 70 14C94 4 114 24 136 12" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"/></svg></div><main className="relative z-10">
         {/* HERO SECTION */}
         <section id="hero" className="min-h-screen flex flex-col justify-center pt-28 pb-16 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
@@ -579,7 +579,7 @@ export default function App() {
                   <span className="bg-gradient-to-r from-white via-white to-[#E11D48] bg-clip-text text-transparent">
                     {portfolioData.personal.displayName}
                   </span>
-                </h1>
+                </h1><svg className="w-48 sm:w-64 h-4 text-[#E11D48]/80 -mt-1" viewBox="0 0 240 16" fill="none"><path className="doodle-stroke" d="M3 11C55 3 115 15 175 6C202 3 222 8 237 10" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round"/></svg>
                 <p className="text-xl sm:text-2xl font-semibold text-[#E11D48]">"{portfolioData.personal.tagline}"</p>
                 <p className="text-sm sm:text-base font-medium text-zinc-300">{portfolioData.personal.title}</p>
               </div>
