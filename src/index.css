@@ -5,3 +5,12 @@
 .animate-pulse-glow { animation: pulseGlow 7s ease-in-out infinite; }
 .reveal-section { opacity: 0; transform: translateY(26px); transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
 .reveal-section.is-visible { opacity: 1; transform: translateY(0); }
+
+@keyframes heroFadeUp { 0% { opacity: 0; transform: translateY(22px); } 100% { opacity: 1; transform: translateY(0); } }
+.hero-stagger > * { opacity: 0; animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.hero-stagger > *:nth-child(1) { animation-delay: 0.05s; }
+.hero-stagger > *:nth-child(2) { animation-delay: 0.16s; }
+.hero-stagger > *:nth-child(3) { animation-delay: 0.28s; }
+.hero-stagger > *:nth-child(4) { animation-delay: 0.4s; }
+.hero-stagger > *:nth-child(5) { animation-delay: 0.52s; }
+.tilt-card { transform-style: preserve-3d; transition: transform 0.2s ease-out, border-color 0.3s ease, box-shadow 0.3s ease; will-change: transform; }

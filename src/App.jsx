@@ -397,14 +397,14 @@ const CreativeArtVisual = ({ item }) => {
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  const [scrolled, setScrolled] = useState(false); const [scrollProgress, setScrollProgress] = useState(0);
   const [mousePos, setMousePos] = useState({ x: -500, y: -500 });
   const [roleIndex, setRoleIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
   const [activePreview, setActivePreview] = useState(null);
   const [profileImgError, setProfileImgError] = useState(false);
-  const [copiedEmail, setCopiedEmail] = useState(false); useEffect(() => { const els = document.querySelectorAll("section:not(#hero)"); els.forEach((el) => el.classList.add("reveal-section")); const obs = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add("is-visible"); }); }, { threshold: 0.12 }); els.forEach((el) => obs.observe(el)); return () => obs.disconnect(); }, []);
+  const [copiedEmail, setCopiedEmail] = useState(false); useEffect(() => { const cards = document.querySelectorAll("#projects article, #creative-lab .group, #hero .lg\\:col-span-5 > div"); const cleanups = []; cards.forEach((card) => { card.classList.add("tilt-card"); const onMove = (e) => { const r = card.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - 0.5; const y = (e.clientY - r.top) / r.height - 0.5; card.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`; }; const onLeave = () => { card.style.transform = ""; }; card.addEventListener("mousemove", onMove); card.addEventListener("mouseleave", onLeave); cleanups.push(() => { card.removeEventListener("mousemove", onMove); card.removeEventListener("mouseleave", onLeave); }); }); const els = document.querySelectorAll("section:not(#hero)"); els.forEach((el) => el.classList.add("reveal-section")); const obs = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add("is-visible"); }); }, { threshold: 0.12 }); els.forEach((el) => obs.observe(el)); return () => { obs.disconnect(); cleanups.forEach((fn) => fn()); }; }, []);
   const [contactState, setContactState] = useState({
     name: "",
     email: "",
@@ -413,7 +413,7 @@ export default function App() {
   });
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 30);
+    const handleScroll = () => { setScrolled(window.scrollY > 30); const h = document.documentElement; const max = h.scrollHeight - h.clientHeight; setScrollProgress(max > 0 ? (window.scrollY / max) * 100 : 0); };
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -504,7 +504,7 @@ export default function App() {
         <div className="absolute bottom-[10%] right-[5%] w-[380px] h-[380px] rounded-full bg-[#E11D48]/10 blur-[140px] animate-pulse-glow" />
       </div>
 
-      <header
+      <div className="fixed top-0 left-0 h-[2.5px] z-[60] bg-gradient-to-r from-[#9E1428] via-[#E11D48] to-rose-400 shadow-[0_0_12px_rgba(225,29,72,0.85)] transition-all duration-150" style={{ width: `${scrollProgress}%` }} /><header
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           scrolled
             ? "bg-[#030303]/85 backdrop-blur-xl border-b border-[#9E1428]/20 py-3.5 shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
@@ -568,7 +568,7 @@ export default function App() {
         {/* HERO SECTION */}
         <section id="hero" className="min-h-screen flex flex-col justify-center pt-28 pb-16 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-7 space-y-6 hero-stagger">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0A0406]/90 border border-[#9E1428]/35 text-xs font-mono text-[#E11D48]">
                 <span className="w-2 h-2 rounded-full bg-[#9E1428] animate-pulse" />
                 <span>DIGITAL IDENTITY // B.TECH CSE • KOLKATA</span>
@@ -716,7 +716,7 @@ export default function App() {
                 </div>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {group.items.map((tech) => (
-                    <span key={tech} className="px-3 py-1.5 rounded-lg bg-[#030303] border border-white/10 text-xs font-medium text-zinc-200">{tech}</span>
+                    <span key={tech} className="px-3 py-1.5 rounded-lg bg-[#030303] border border-white/10 hover:border-[#E11D48]/60 hover:text-white hover:scale-105 transition-all duration-200 cursor-default text-xs font-medium text-zinc-200">{tech}</span>
                   ))}
                 </div>
               </div>
