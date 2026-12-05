@@ -1,7 +1,7 @@
-export default async function handler(req, res) {
+﻿export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) return res.status(500).json({ reply: "GEMINI_API_KEY is not set in Vercel yet! Add it in Vercel Project Settings -> Environment Variables and redeploy." });
+  const apiKey = (process.env.GEMINI_API_KEY || "").trim();
+  if (!apiKey) return res.status(500).json({ reply: "GEMINI_API_KEY is missing in Vercel!" });
 
   try {
     const { message, history = [] } = req.body || {};
@@ -28,7 +28,7 @@ If someone asks in Bengali or Hinglish, reply in the same language/script natura
       { role: "user", parts: [{ text: message }] }
     ];
 
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -39,9 +39,9 @@ If someone asks in Bengali or Hinglish, reply in the same language/script natura
     });
 
     const data = await r.json();
-    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "Hmm, I couldn't process that right now. Try asking about Fardin's projects or skills!";
+    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || `API Error: ${data?.error?.message || "Unknown error"}`;
     return res.status(200).json({ reply });
   } catch (e) {
-    return res.status(500).json({ reply: "Connection hiccup! Please try again in a second." });
+    return res.status(500).json({ reply: `Server Error: ${e.message}` });
   }
 }
