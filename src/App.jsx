@@ -58,7 +58,7 @@ const portfolioData = {
     name: "SK Fardin",
     displayName: "SK FARDIN",
     tagline: "Building ideas into reality.",
-    finalTagline: "Building ideas into reality â€” one project at a time.",
+    finalTagline: "Building ideas into reality — one project at a time.",
     title: "Computer Science Student | Technology Enthusiast | Creative Explorer",
     profileImage: "/bestpic.jpeg",
     typingRoles: [
@@ -152,7 +152,7 @@ const portfolioData = {
         "Emergency alert system"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      accentGradient: "from-purple-600/30 via-indigo-900/20 to-[#11111A]"
+      accentGradient: "from-rose-600/30 via-red-900/20 to-[#0A0406]"
     },
     {
       id: "02",
@@ -170,7 +170,7 @@ const portfolioData = {
         "Responsive interface prototyping"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      accentGradient: "from-violet-600/30 via-fuchsia-900/20 to-[#11111A]"
+      accentGradient: "from-violet-600/30 via-rose-900/20 to-[#0A0406]"
     },
     {
       id: "03",
@@ -188,7 +188,7 @@ const portfolioData = {
         "Minimal and cozy user interface"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      accentGradient: "from-indigo-600/30 via-purple-900/20 to-[#11111A]"
+      accentGradient: "from-red-600/30 via-rose-900/20 to-[#0A0406]"
     },
     {
       id: "04",
@@ -206,7 +206,7 @@ const portfolioData = {
         "Modular AI API integration"
       ],
       githubUrl: "https://github.com/SKFARDIN86",
-      accentGradient: "from-purple-500/30 via-slate-900/40 to-[#11111A]"
+      accentGradient: "from-rose-500/30 via-slate-900/40 to-[#0A0406]"
     }
   ],
 
@@ -214,7 +214,7 @@ const portfolioData = {
     {
       id: "art-02",
       title: "Unreal Engine Atmospheric Environment",
-      tag: "Unreal Engine â€¢ Featured Render",
+      tag: "Unreal Engine • Featured Render",
       description:
         "Volumetric desert haze, futuristic monolithic structures, and moody amber lighting composed and rendered in Unreal Engine.",
       aspect: "lg:col-span-7",
@@ -293,9 +293,9 @@ const portfolioData = {
 const CreativeArtVisual = ({ item }) => {
   const [imgFailed, setImgFailed] = useState(false);
 
-  if (item.videoSrc) { return (<div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden"><video src={item.videoSrc} autoPlay loop muted playsInline controls className="w-full h-full object-cover" /></div>); } if (item.videoEmbed) {
+  if (item.videoSrc) { return (<div className="relative w-full h-full min-h-[280px] bg-[#030303] overflow-hidden"><video src={item.videoSrc} autoPlay loop muted playsInline controls className="w-full h-full object-cover" /></div>); } if (item.videoEmbed) {
     return (
-      <div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden">
+      <div className="relative w-full h-full min-h-[280px] bg-[#030303] overflow-hidden">
         <iframe
           src={item.videoEmbed}
           title={item.title}
@@ -309,35 +309,35 @@ const CreativeArtVisual = ({ item }) => {
 
   if (item.image && !imgFailed) {
     return (
-      <div className="relative w-full h-full min-h-[280px] bg-[#08080D] overflow-hidden">
+      <div className="relative w-full h-full min-h-[280px] bg-[#030303] overflow-hidden">
         <img
           src={item.image}
           alt={item.title}
           onError={() => setImgFailed(true)}
-          className="w-full h-full object-contain bg-[#08080D] p-2"
+          className="w-full h-full object-contain bg-[#030303] p-2"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-transparent to-black/20 opacity-70" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0406] via-transparent to-black/20 opacity-70" />
       </div>
     );
   }
 
   if (item.visualTheme === "blender") {
     return (
-      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#161229] via-[#0d0b18] to-[#1e1338] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#140508] via-[#070204] to-[#24080E] flex items-center justify-center overflow-hidden">
         <div
           className="absolute inset-0 opacity-25"
           style={{
             backgroundImage:
-              "linear-gradient(to right, rgba(139,92,246,0.25) 1px, transparent 1px), linear-gradient(to bottom, rgba(139,92,246,0.25) 1px, transparent 1px)",
+              "linear-gradient(to right, rgba(158, 20, 40,0.25) 1px, transparent 1px), linear-gradient(to bottom, rgba(158, 20, 40,0.25) 1px, transparent 1px)",
             backgroundSize: "32px 32px",
             transform: "perspective(500px) rotateX(45deg) scale(1.4)"
           }}
         />
         <div className="relative z-10 flex flex-col items-center">
-          <div className="w-24 h-24 rounded-2xl border border-purple-400/40 bg-purple-500/10 backdrop-blur-md rotate-12 flex items-center justify-center shadow-[0_0_50px_rgba(139,92,246,0.3)] group-hover:rotate-45 transition-transform duration-700">
-            <div className="w-14 h-14 rounded-xl border border-purple-300/60 bg-gradient-to-tr from-purple-600/40 to-fuchsia-400/20 -rotate-12" />
+          <div className="w-24 h-24 rounded-2xl border border-rose-400/40 bg-rose-500/10 backdrop-blur-md rotate-12 flex items-center justify-center shadow-[0_0_50px_rgba(158, 20, 40,0.3)] group-hover:rotate-45 transition-transform duration-700">
+            <div className="w-14 h-14 rounded-xl border border-rose-300/60 bg-gradient-to-tr from-rose-600/40 to-rose-400/20 -rotate-12" />
           </div>
-          <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-purple-300/80 bg-black/50 px-3 py-1 rounded-full border border-purple-500/30">
+          <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-rose-300/80 bg-black/50 px-3 py-1 rounded-full border border-rose-500/30">
             Blender 3D Showcase
           </span>
         </div>
@@ -347,16 +347,16 @@ const CreativeArtVisual = ({ item }) => {
 
   if (item.visualTheme === "cinema") {
     return (
-      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#0c0c14] via-[#18122b] to-[#0f0d1a] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-4 border border-purple-400/20 pointer-events-none flex flex-col justify-between p-3">
-          <div className="flex justify-between text-[10px] font-mono text-purple-300/60">
-            <span>REC â— 24FPS</span>
+      <div className="relative w-full h-full min-h-[280px] bg-gradient-to-br from-[#050203] via-[#1A060B] to-[#080204] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-4 border border-rose-400/20 pointer-events-none flex flex-col justify-between p-3">
+          <div className="flex justify-between text-[10px] font-mono text-rose-300/60">
+            <span>REC ● 24FPS</span>
             <span className="pr-24">35MM ANAMORPHIC</span>
           </div>
-          <div className="self-center w-20 h-20 rounded-full border border-dashed border-purple-400/40 flex items-center justify-center">
-            <div className="w-2 h-2 rounded-full bg-purple-400" />
+          <div className="self-center w-20 h-20 rounded-full border border-dashed border-rose-400/40 flex items-center justify-center">
+            <div className="w-2 h-2 rounded-full bg-rose-400" />
           </div>
-          <div className="flex justify-between text-[10px] font-mono text-purple-300/60">
+          <div className="flex justify-between text-[10px] font-mono text-rose-300/60">
             <span>ISO 800</span>
             <span>SCENE_03.EXR</span>
           </div>
@@ -366,30 +366,30 @@ const CreativeArtVisual = ({ item }) => {
   }
 
   return (
-    <div className="relative w-full h-full min-h-[280px] bg-gradient-to-r from-[#110e1f] via-[#1b1333] to-[#0e0c18] flex flex-col items-center justify-center p-6 overflow-hidden">
+    <div className="relative w-full h-full min-h-[280px] bg-gradient-to-r from-[#110407] via-[#21070D] to-[#060203] flex flex-col items-center justify-center p-6 overflow-hidden">
       <div className="w-full max-w-md space-y-2.5 opacity-85">
         <div className="flex items-center gap-2">
-          <span className="text-[10px] font-mono text-purple-400 w-10">V2</span>
-          <div className="h-5 flex-1 rounded bg-purple-500/20 border border-purple-400/40 flex items-center px-2 text-[10px] font-mono text-purple-200">
+          <span className="text-[10px] font-mono text-rose-400 w-10">V2</span>
+          <div className="h-5 flex-1 rounded bg-rose-500/20 border border-rose-400/40 flex items-center px-2 text-[10px] font-mono text-rose-200">
             COLOR_GRADE_LUT.CUBE
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-[10px] font-mono text-purple-400 w-10">V1</span>
-          <div className="h-6 w-2/3 rounded bg-indigo-500/25 border border-indigo-400/40 flex items-center px-2 text-[10px] font-mono text-indigo-200">
+          <span className="text-[10px] font-mono text-rose-400 w-10">V1</span>
+          <div className="h-6 w-2/3 rounded bg-red-500/25 border border-red-400/40 flex items-center px-2 text-[10px] font-mono text-red-200">
             YOUTUBE_REDTEMP_EDIT.MP4
           </div>
-          <div className="h-6 flex-1 rounded bg-fuchsia-500/20 border border-fuchsia-400/40" />
+          <div className="h-6 flex-1 rounded bg-rose-500/20 border border-rose-400/40" />
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-[10px] font-mono text-purple-400 w-10">A1</span>
-          <div className="h-5 w-full rounded bg-purple-900/30 border border-purple-500/30 flex items-center px-2 text-[10px] font-mono text-zinc-400">
+          <span className="text-[10px] font-mono text-rose-400 w-10">A1</span>
+          <div className="h-5 w-full rounded bg-rose-900/30 border border-rose-500/30 flex items-center px-2 text-[10px] font-mono text-zinc-400">
             SFX_AND_AMBIENT_MIX.WAV
           </div>
         </div>
       </div>
-      <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-purple-300/80 bg-black/50 px-3 py-1 rounded-full border border-purple-500/30">
-        YouTube Channel â€¢ @redtemp
+      <span className="mt-5 text-[11px] font-mono tracking-widest uppercase text-rose-300/80 bg-black/50 px-3 py-1 rounded-full border border-rose-500/30">
+        YouTube Channel • @redtemp
       </span>
     </div>
   );
@@ -454,12 +454,12 @@ export default function App() {
 
   const getSkillIcon = (type) => {
     switch (type) {
-      case "code": return <Code2 className="w-5 h-5 text-[#A78BFA]" />;
-      case "terminal": return <Terminal className="w-5 h-5 text-[#A78BFA]" />;
-      case "layers": return <Layers className="w-5 h-5 text-[#A78BFA]" />;
-      case "sliders": return <Sliders className="w-5 h-5 text-[#A78BFA]" />;
-      case "cpu": return <Cpu className="w-5 h-5 text-[#A78BFA]" />;
-      default: return <Sparkles className="w-5 h-5 text-[#A78BFA]" />;
+      case "code": return <Code2 className="w-5 h-5 text-[#E11D48]" />;
+      case "terminal": return <Terminal className="w-5 h-5 text-[#E11D48]" />;
+      case "layers": return <Layers className="w-5 h-5 text-[#E11D48]" />;
+      case "sliders": return <Sliders className="w-5 h-5 text-[#E11D48]" />;
+      case "cpu": return <Cpu className="w-5 h-5 text-[#E11D48]" />;
+      default: return <Sparkles className="w-5 h-5 text-[#E11D48]" />;
     }
   };
 
@@ -483,11 +483,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#08080D] text-white selection:bg-[#8B5CF6]/40 selection:text-white overflow-x-hidden font-sans">
+    <div className="min-h-screen bg-[#030303] text-white selection:bg-[#9E1428]/40 selection:text-white overflow-x-hidden font-sans">
       <div
         className="pointer-events-none fixed inset-0 z-30 hidden lg:block transition-opacity duration-300"
         style={{
-          background: `radial-gradient(550px circle at ${mousePos.x}px ${mousePos.y}px, rgba(139, 92, 246, 0.07), transparent 80%)`
+          background: `radial-gradient(550px circle at ${mousePos.x}px ${mousePos.y}px, rgba(158, 20, 40, 0.07), transparent 80%)`
         }}
       />
 
@@ -496,30 +496,30 @@ export default function App() {
           className="absolute inset-0 opacity-[0.14]"
           style={{
             backgroundImage:
-              "linear-gradient(to right, rgba(139, 92, 246, 0.15) 1px, transparent 1px), linear-gradient(to bottom, rgba(139, 92, 246, 0.15) 1px, transparent 1px)",
+              "linear-gradient(to right, rgba(158, 20, 40, 0.15) 1px, transparent 1px), linear-gradient(to bottom, rgba(158, 20, 40, 0.15) 1px, transparent 1px)",
             backgroundSize: "48px 48px"
           }}
         />
-        <div className="absolute top-[-10%] left-[10%] w-[420px] h-[420px] rounded-full bg-[#8B5CF6]/15 blur-[130px]" />
-        <div className="absolute bottom-[10%] right-[5%] w-[380px] h-[380px] rounded-full bg-[#A78BFA]/10 blur-[140px]" />
+        <div className="absolute top-[-10%] left-[10%] w-[420px] h-[420px] rounded-full bg-[#9E1428]/15 blur-[130px]" />
+        <div className="absolute bottom-[10%] right-[5%] w-[380px] h-[380px] rounded-full bg-[#E11D48]/10 blur-[140px]" />
       </div>
 
       <header
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           scrolled
-            ? "bg-[#08080D]/85 backdrop-blur-xl border-b border-[#8B5CF6]/20 py-3.5 shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
+            ? "bg-[#030303]/85 backdrop-blur-xl border-b border-[#9E1428]/20 py-3.5 shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
             : "bg-transparent py-5"
         }`}
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">
           <a href="#hero" className="flex items-center gap-2.5 group focus:outline-none">
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#8B5CF6] to-purple-900 p-[1px] shadow-[0_0_20px_rgba(139,92,246,0.35)]">
-              <div className="w-full h-full rounded-[7px] bg-[#08080D] flex items-center justify-center font-mono font-bold text-sm text-[#A78BFA] group-hover:text-white transition-colors">
+            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#9E1428] to-rose-900 p-[1px] shadow-[0_0_20px_rgba(158, 20, 40,0.35)]">
+              <div className="w-full h-full rounded-[7px] bg-[#030303] flex items-center justify-center font-mono font-bold text-sm text-[#E11D48] group-hover:text-white transition-colors">
                 SF
               </div>
             </div>
             <span className="font-bold tracking-wider text-base sm:text-lg text-white">
-              SK <span className="text-[#A78BFA]">FARDIN</span>
+              SK <span className="text-[#E11D48]">FARDIN</span>
             </span>
           </a>
 
@@ -528,7 +528,7 @@ export default function App() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-[#A1A1AA] hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#8B5CF6] hover:after:w-full after:transition-all after:duration-300"
+                className="text-sm text-[#A1A1AA] hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#9E1428] hover:after:w-full after:transition-all after:duration-300"
               >
                 {link.label}
               </a>
@@ -536,25 +536,25 @@ export default function App() {
           </nav>
 
           <div className="hidden md:flex items-center gap-2.5">
-            <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all">
+            <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="p-2 rounded-lg bg-[#0A0406] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#9E1428]/60 transition-all">
               <Github className="w-4 h-4" />
             </a>
-            <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all">
+            <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="p-2 rounded-lg bg-[#0A0406] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#9E1428]/60 transition-all">
               <Linkedin className="w-4 h-4" />
             </a>
-            <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" aria-label="YouTube" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all">
+            <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" aria-label="YouTube" className="p-2 rounded-lg bg-[#0A0406] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#9E1428]/60 transition-all">
               <YoutubeIcon className="w-4 h-4" />
             </a>
-            <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="p-2 rounded-lg bg-[#11111A] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#8B5CF6]/60 transition-all"><InstagramIcon className="w-4 h-4" /></a>
+            <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="p-2 rounded-lg bg-[#0A0406] border border-white/10 text-[#A1A1AA] hover:text-white hover:border-[#9E1428]/60 transition-all"><InstagramIcon className="w-4 h-4" /></a>
           </div>
 
-          <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label="Toggle Menu" className="md:hidden p-2 rounded-lg bg-[#11111A] border border-[#8B5CF6]/30 text-white">
+          <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label="Toggle Menu" className="md:hidden p-2 rounded-lg bg-[#0A0406] border border-[#9E1428]/30 text-white">
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
         </div>
 
         {mobileMenuOpen && (
-          <div className="md:hidden bg-[#11111A]/95 backdrop-blur-xl border-b border-[#8B5CF6]/25 px-6 py-5 space-y-3">
+          <div className="md:hidden bg-[#0A0406]/95 backdrop-blur-xl border-b border-[#9E1428]/25 px-6 py-5 space-y-3">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setMobileMenuOpen(false)} className="block py-2 text-sm font-medium text-[#A1A1AA] hover:text-white">
                 {link.label}
@@ -569,25 +569,25 @@ export default function App() {
         <section id="hero" className="min-h-screen flex flex-col justify-center pt-28 pb-16 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#11111A]/90 border border-[#8B5CF6]/35 text-xs font-mono text-[#A78BFA]">
-                <span className="w-2 h-2 rounded-full bg-[#8B5CF6] animate-pulse" />
-                <span>DIGITAL IDENTITY // B.TECH CSE â€¢ KOLKATA</span>
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0A0406]/90 border border-[#9E1428]/35 text-xs font-mono text-[#E11D48]">
+                <span className="w-2 h-2 rounded-full bg-[#9E1428] animate-pulse" />
+                <span>DIGITAL IDENTITY // B.TECH CSE • KOLKATA</span>
               </div>
 
               <div className="space-y-3">
                 <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08]">
-                  <span className="bg-gradient-to-r from-white via-white to-[#A78BFA] bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-white via-white to-[#E11D48] bg-clip-text text-transparent">
                     {portfolioData.personal.displayName}
                   </span>
                 </h1>
-                <p className="text-xl sm:text-2xl font-semibold text-[#A78BFA]">"{portfolioData.personal.tagline}"</p>
+                <p className="text-xl sm:text-2xl font-semibold text-[#E11D48]">"{portfolioData.personal.tagline}"</p>
                 <p className="text-sm sm:text-base font-medium text-zinc-300">{portfolioData.personal.title}</p>
               </div>
 
               <div className="h-8 flex items-center font-mono text-sm sm:text-base text-[#A1A1AA]">
-                <span className="text-[#8B5CF6] mr-2">&gt;</span>
+                <span className="text-[#9E1428] mr-2">&gt;</span>
                 <span>{displayedText}</span>
-                <span className="inline-block w-2 h-5 ml-1 bg-[#8B5CF6] animate-pulse" />
+                <span className="inline-block w-2 h-5 ml-1 bg-[#9E1428] animate-pulse" />
               </div>
 
               <p className="text-[#A1A1AA] text-sm sm:text-base max-w-2xl leading-relaxed">
@@ -595,34 +595,34 @@ export default function App() {
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
-                <a href="#projects" className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#8B5CF6] to-purple-700 hover:from-[#7C3AED] hover:to-purple-600 text-white font-semibold text-sm shadow-[0_0_30px_rgba(139,92,246,0.4)] transition-all flex items-center gap-2">
+                <a href="#projects" className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#9E1428] to-rose-700 hover:from-[#7A0E1E] hover:to-rose-600 text-white font-semibold text-sm shadow-[0_0_30px_rgba(158, 20, 40,0.4)] transition-all flex items-center gap-2">
                   <span>View My Projects</span>
                   <FolderGit2 className="w-4 h-4" />
                 </a>
-                <a href="#contact" className="px-6 py-3.5 rounded-xl bg-[#11111A]/90 hover:bg-[#181826] border border-[#8B5CF6]/40 hover:border-[#A78BFA] text-white font-semibold text-sm transition-all flex items-center gap-2">
+                <a href="#contact" className="px-6 py-3.5 rounded-xl bg-[#0A0406]/90 hover:bg-[#16070B] border border-[#9E1428]/40 hover:border-[#E11D48] text-white font-semibold text-sm transition-all flex items-center gap-2">
                   <span>Contact Me</span>
-                  <Mail className="w-4 h-4 text-[#A78BFA]" />
+                  <Mail className="w-4 h-4 text-[#E11D48]" />
                 </a>
               </div>
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative rounded-2xl bg-[#11111A]/80 backdrop-blur-xl border border-[#8B5CF6]/30 p-6 shadow-[0_0_60px_rgba(139,92,246,0.16)]">
+              <div className="relative rounded-2xl bg-[#0A0406]/80 backdrop-blur-xl border border-[#9E1428]/30 p-6 shadow-[0_0_60px_rgba(158, 20, 40,0.16)]">
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-white/10">
                   <div className="flex items-center gap-2">
-                    <span className="w-3 h-3 rounded-full bg-purple-500/60" />
-                    <span className="w-3 h-3 rounded-full bg-indigo-500/40" />
+                    <span className="w-3 h-3 rounded-full bg-rose-500/60" />
+                    <span className="w-3 h-3 rounded-full bg-red-500/40" />
                     <span className="w-3 h-3 rounded-full bg-zinc-700" />
                   </div>
                   <span className="text-[11px] font-mono text-[#A1A1AA]">fardin@dev-identity:~</span>
                 </div>
                 <div className="font-mono text-xs sm:text-sm space-y-2.5 leading-relaxed">
                   <p className="text-zinc-500">// Core Developer Profile</p>
-                  <p><span className="text-[#A78BFA]">const</span> <span className="text-white">developer</span> = {"{"}</p>
+                  <p><span className="text-[#E11D48]">const</span> <span className="text-white">developer</span> = {"{"}</p>
                   <p className="pl-4"><span className="text-zinc-400">name:</span> <span className="text-emerald-300">"SK Fardin"</span>,</p>
                   <p className="pl-4"><span className="text-zinc-400">degree:</span> <span className="text-emerald-300">"B.Tech CSE"</span>,</p>
                   <p className="pl-4"><span className="text-zinc-400">university:</span> <span className="text-emerald-300">"Adamas University"</span>,</p>
-                  <p className="pl-4"><span className="text-zinc-400">focus:</span> [<span className="text-purple-300">"Software"</span>, <span className="text-purple-300">"AI"</span>, <span className="text-purple-300">"IoT"</span>, <span className="text-purple-300">"3D Art"</span>],</p>
+                  <p className="pl-4"><span className="text-zinc-400">focus:</span> [<span className="text-rose-300">"Software"</span>, <span className="text-rose-300">"AI"</span>, <span className="text-rose-300">"IoT"</span>, <span className="text-rose-300">"3D Art"</span>],</p>
                   <p className="pl-4"><span className="text-zinc-400">motto:</span> <span className="text-amber-200">"Building ideas into reality."</span></p>
                   <p>{"};"}</p>
                 </div>
@@ -631,9 +631,9 @@ export default function App() {
           </div>
 
           <div className="mt-16 flex justify-center">
-            <a href="#about" className="flex flex-col items-center gap-1.5 text-xs font-mono text-[#A1A1AA] hover:text-[#A78BFA]">
+            <a href="#about" className="flex flex-col items-center gap-1.5 text-xs font-mono text-[#A1A1AA] hover:text-[#E11D48]">
               <span>SCROLL TO EXPLORE</span>
-              <ChevronDown className="w-4 h-4 animate-bounce text-[#8B5CF6]" />
+              <ChevronDown className="w-4 h-4 animate-bounce text-[#9E1428]" />
             </a>
           </div>
         </section>
@@ -641,19 +641,19 @@ export default function App() {
         {/* ABOUT SECTION */}
         <section id="about" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">01 // IDENTITY & VISION</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">About <span className="text-[#8B5CF6]">Me</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">01 // IDENTITY & VISION</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">About <span className="text-[#9E1428]">Me</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-7 rounded-2xl bg-[#11111A]/75 backdrop-blur-xl border border-white/10 p-6 sm:p-8 space-y-5">
+            <div className="lg:col-span-7 rounded-2xl bg-[#0A0406]/75 backdrop-blur-xl border border-white/10 p-6 sm:p-8 space-y-5">
               {portfolioData.personal.aboutParagraphs.map((paragraph, idx) => (
                 <p key={idx} className="text-zinc-300 text-sm sm:text-base leading-relaxed">{paragraph}</p>
               ))}
             </div>
 
-            <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#151522] to-[#11111A] border border-[#8B5CF6]/35 overflow-hidden">
-              <div className="relative h-80 w-full bg-[#08080D] overflow-hidden border-b border-white/10">
+            <div className="lg:col-span-5 rounded-2xl bg-gradient-to-b from-[#120609] to-[#0A0406] border border-[#9E1428]/35 overflow-hidden">
+              <div className="relative h-80 w-full bg-[#030303] overflow-hidden border-b border-white/10">
                 {!profileImgError ? (
                   <img
                     src={portfolioData.personal.profileImage}
@@ -662,14 +662,14 @@ export default function App() {
                     className="w-full h-full object-cover object-[center_32%]"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#8B5CF6]/30 to-[#08080D]">
-                    <span className="text-4xl font-bold text-[#A78BFA]">SF</span>
+                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#9E1428]/30 to-[#030303]">
+                    <span className="text-4xl font-bold text-[#E11D48]">SF</span>
                   </div>
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0406] via-transparent to-transparent" />
                 <div className="absolute bottom-4 left-6 right-6">
                   <h3 className="text-2xl font-bold text-white">{portfolioData.personal.name}</h3>
-                  <p className="text-xs text-[#A78BFA] font-medium">B.Tech CSE Undergraduate</p>
+                  <p className="text-xs text-[#E11D48] font-medium">B.Tech CSE Undergraduate</p>
                 </div>
               </div>
 
@@ -677,7 +677,7 @@ export default function App() {
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between gap-4">
                     <span className="text-[#A1A1AA]">Location</span>
-                    <span className="text-white font-medium flex items-center gap-1"><MapPin className="w-3.5 h-3.5 text-[#8B5CF6]" />Kolkata, India</span>
+                    <span className="text-white font-medium flex items-center gap-1"><MapPin className="w-3.5 h-3.5 text-[#9E1428]" />Kolkata, India</span>
                   </div>
                   <div className="flex justify-between gap-4">
                     <span className="text-[#A1A1AA]">University</span>
@@ -685,11 +685,11 @@ export default function App() {
                   </div>
                   <div className="flex justify-between gap-4">
                     <span className="text-[#A1A1AA]">GitHub</span>
-                    <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" className="text-[#A78BFA] hover:underline font-mono text-xs">@{portfolioData.personal.githubUsername}</a>
+                    <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" className="text-[#E11D48] hover:underline font-mono text-xs">@{portfolioData.personal.githubUsername}</a>
                   </div>
                   <div className="flex justify-between gap-4">
                     <span className="text-[#A1A1AA]">YouTube</span>
-                    <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" className="text-[#A78BFA] hover:underline font-mono text-xs">{portfolioData.personal.youtubeHandle}</a>
+                    <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" className="text-[#E11D48] hover:underline font-mono text-xs">{portfolioData.personal.youtubeHandle}</a>
                   </div>
                 </div>
               </div>
@@ -700,15 +700,15 @@ export default function App() {
         {/* SKILLS SECTION */}
         <section id="skills" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">02 // TECHNICAL STACK & TOOLS</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Technologies & <span className="text-[#8B5CF6]">Creative Tools</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">02 // TECHNICAL STACK & TOOLS</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Technologies & <span className="text-[#9E1428]">Creative Tools</span></h2>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {portfolioData.skills.map((group) => (
-              <div key={group.category} className="rounded-2xl bg-[#11111A]/80 border border-white/10 hover:border-[#8B5CF6]/50 p-6 transition-all">
+              <div key={group.category} className="rounded-2xl bg-[#0A0406]/80 border border-white/10 hover:border-[#9E1428]/50 p-6 transition-all">
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2.5 rounded-xl bg-[#8B5CF6]/15 border border-[#8B5CF6]/30">{getSkillIcon(group.icon)}</div>
+                  <div className="p-2.5 rounded-xl bg-[#9E1428]/15 border border-[#9E1428]/30">{getSkillIcon(group.icon)}</div>
                   <div>
                     <h3 className="font-bold text-base text-white">{group.category}</h3>
                     <p className="text-[11px] text-[#A1A1AA]">{group.subtitle}</p>
@@ -716,7 +716,7 @@ export default function App() {
                 </div>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {group.items.map((tech) => (
-                    <span key={tech} className="px-3 py-1.5 rounded-lg bg-[#08080D] border border-white/10 text-xs font-medium text-zinc-200">{tech}</span>
+                    <span key={tech} className="px-3 py-1.5 rounded-lg bg-[#030303] border border-white/10 text-xs font-medium text-zinc-200">{tech}</span>
                   ))}
                 </div>
               </div>
@@ -727,31 +727,31 @@ export default function App() {
         {/* PROJECTS SECTION (BLIND STICK PHOTO + GOOGLE DRIVE DEMO VIDEO) */}
         <section id="projects" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">03 // ENGINEERING & BUILDS</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Featured <span className="text-[#8B5CF6]">Projects</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">03 // ENGINEERING & BUILDS</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Featured <span className="text-[#9E1428]">Projects</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8">
             {portfolioData.projects.map((project) => (
-              <article key={project.id} className="group rounded-2xl bg-[#11111A]/85 border border-white/10 hover:border-[#8B5CF6]/55 overflow-hidden transition-all flex flex-col justify-between">
+              <article key={project.id} className="group rounded-2xl bg-[#0A0406]/85 border border-white/10 hover:border-[#9E1428]/55 overflow-hidden transition-all flex flex-col justify-between">
                 <div>
                   <div className={`relative ${project.image ? "h-64" : "h-48"} bg-gradient-to-br ${project.accentGradient} p-6 flex flex-col justify-between border-b border-white/10 overflow-hidden`}>
                     {project.image && (
                       <>
                         <img src={project.image} alt={project.title} className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#11111A] via-[#11111A]/55 to-black/40" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0406] via-[#0A0406]/55 to-black/40" />
                       </>
                     )}
 
                     <div className="relative z-10 flex flex-wrap items-center justify-between gap-2">
-                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-black/65 backdrop-blur-md border border-[#8B5CF6]/40 text-[#A78BFA]">PROJECT {project.id}</span>
+                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-black/65 backdrop-blur-md border border-[#9E1428]/40 text-[#E11D48]">PROJECT {project.id}</span>
                       <div className="flex flex-wrap items-center gap-2">
                         {project.image && (
                           <button
                             type="button"
                             onClick={() =>
                               setActivePreview({
-                                tag: `${project.category} â€¢ Prototype Photo`,
+                                tag: `${project.category} • Prototype Photo`,
                                 title: project.title,
                                 description: project.description,
                                 image: project.image
@@ -768,27 +768,27 @@ export default function App() {
                             type="button"
                             onClick={() =>
                               setActivePreview({
-                                tag: `${project.category} â€¢ Demo Video`,
+                                tag: `${project.category} • Demo Video`,
                                 title: project.title,
                                 description: project.description,
                                 videoEmbed: project.videoEmbed
                               })
                             }
-                            className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-[#8B5CF6] hover:bg-[#7C3AED] text-white shadow-[0_0_15px_rgba(139,92,246,0.5)] transition-colors"
+                            className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-[#9E1428] hover:bg-[#7A0E1E] text-white shadow-[0_0_15px_rgba(158, 20, 40,0.5)] transition-colors"
                           >
                             <Film className="w-3.5 h-3.5" />
                             <span>Watch Video</span>
                           </button>
                         )}
-                        <span className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full bg-[#08080D]/85 border border-white/10 text-zinc-300">
-                          <Clock className="w-3.5 h-3.5 text-[#8B5CF6]" />
+                        <span className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full bg-[#030303]/85 border border-white/10 text-zinc-300">
+                          <Clock className="w-3.5 h-3.5 text-[#9E1428]" />
                           {project.status}
                         </span>
                       </div>
                     </div>
 
                     <div className="relative z-10">
-                      <p className="text-xs font-mono text-purple-300 uppercase tracking-wider">{project.category}</p>
+                      <p className="text-xs font-mono text-rose-300 uppercase tracking-wider">{project.category}</p>
                       <h3 className="text-2xl font-bold text-white mt-1">{project.title}</h3>
                     </div>
                   </div>
@@ -801,7 +801,7 @@ export default function App() {
                       <ul className="grid sm:grid-cols-2 gap-2">
                         {project.features.map((feat) => (
                           <li key={feat} className="flex items-start gap-2 text-xs sm:text-sm text-zinc-300">
-                            <CheckCircle2 className="w-4 h-4 text-[#8B5CF6] shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-4 h-4 text-[#9E1428] shrink-0 mt-0.5" />
                             <span>{feat}</span>
                           </li>
                         ))}
@@ -812,16 +812,16 @@ export default function App() {
                       <h4 className="text-xs font-mono uppercase tracking-wider text-[#A1A1AA] mb-2.5">Technologies & Components</h4>
                       <div className="flex flex-wrap gap-2">
                         {project.technologies.map((tech) => (
-                          <span key={tech} className="px-2.5 py-1 rounded-md bg-[#08080D] border border-[#8B5CF6]/25 text-xs font-mono text-[#A78BFA]">{tech}</span>
+                          <span key={tech} className="px-2.5 py-1 rounded-md bg-[#030303] border border-[#9E1428]/25 text-xs font-mono text-[#E11D48]">{tech}</span>
                         ))}
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="px-6 sm:px-7 py-4 bg-[#08080D]/60 border-t border-white/10 flex items-center justify-between">
-                  <a href={project.githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-white hover:text-[#A78BFA]">
-                    <Github className="w-4 h-4 text-[#8B5CF6]" />
+                <div className="px-6 sm:px-7 py-4 bg-[#030303]/60 border-t border-white/10 flex items-center justify-between">
+                  <a href={project.githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-white hover:text-[#E11D48]">
+                    <Github className="w-4 h-4 text-[#9E1428]" />
                     <span>GitHub Profile</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-70" />
                   </a>
@@ -835,26 +835,26 @@ export default function App() {
         {/* CREATIVE LAB SECTION */}
         <section id="creative-lab" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">04 // BEYOND CODE</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Creative <span className="text-[#8B5CF6]">Lab</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">04 // BEYOND CODE</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Creative <span className="text-[#9E1428]">Lab</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-6">
             {portfolioData.creativeLab.map((item) => (
-              <div key={item.id} className={`${item.aspect} group rounded-2xl bg-[#11111A] border border-[#8B5CF6]/25 hover:border-[#A78BFA]/70 overflow-hidden flex flex-col justify-between`}>
+              <div key={item.id} className={`${item.aspect} group rounded-2xl bg-[#0A0406] border border-[#9E1428]/25 hover:border-[#E11D48]/70 overflow-hidden flex flex-col justify-between`}>
                 <div className="relative overflow-hidden border-b border-white/10">
                   <CreativeArtVisual item={item} />
-                  <button onClick={() => setActivePreview(item)} className="absolute top-4 right-4 px-3 py-1.5 rounded-lg bg-black/70 hover:bg-[#8B5CF6] border border-white/15 text-xs font-medium text-white flex items-center gap-1.5">
+                  <button onClick={() => setActivePreview(item)} className="absolute top-4 right-4 px-3 py-1.5 rounded-lg bg-black/70 hover:bg-[#9E1428] border border-white/15 text-xs font-medium text-white flex items-center gap-1.5">
                     <Eye className="w-3.5 h-3.5" />
                     <span>{item.image ? "Full View" : "Preview"}</span>
                   </button>
                 </div>
                 <div className="p-6">
-                  <span className="text-[11px] font-mono uppercase tracking-wider text-[#A78BFA]">{item.tag}</span>
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-[#E11D48]">{item.tag}</span>
                   <h3 className="text-lg sm:text-xl font-bold text-white mt-1">{item.title}</h3>
                   <p className="text-xs sm:text-sm text-[#A1A1AA] mt-1.5">{item.description}</p>
                   {item.link && (
-                    <a href={item.link} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#A78BFA] hover:text-white">
+                    <a href={item.link} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#E11D48] hover:text-white">
                       <YoutubeIcon className="w-4 h-4 text-red-400" />
                       <span>{item.linkLabel}</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -869,25 +869,25 @@ export default function App() {
         {/* EDUCATION SECTION */}
         <section id="education" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">05 // ACADEMIC BACKGROUND</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2"><span className="text-[#8B5CF6]">Education</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">05 // ACADEMIC BACKGROUND</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2"><span className="text-[#9E1428]">Education</span></h2>
           </div>
 
-          <div className="relative pl-6 sm:pl-10 border-l-2 border-[#8B5CF6]/40 max-w-4xl">
-            <div className="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#8B5CF6]" />
-            <div className="rounded-2xl bg-[#11111A]/85 border border-[#8B5CF6]/35 p-6 sm:p-8 flex flex-wrap items-start justify-between gap-4">
+          <div className="relative pl-6 sm:pl-10 border-l-2 border-[#9E1428]/40 max-w-4xl">
+            <div className="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#9E1428]" />
+            <div className="rounded-2xl bg-[#0A0406]/85 border border-[#9E1428]/35 p-6 sm:p-8 flex flex-wrap items-start justify-between gap-4">
               <div className="flex items-start gap-4">
-                <div className="p-3 rounded-xl bg-[#8B5CF6]/15 border border-[#8B5CF6]/35 hidden sm:block">
-                  <GraduationCap className="w-6 h-6 text-[#A78BFA]" />
+                <div className="p-3 rounded-xl bg-[#9E1428]/15 border border-[#9E1428]/35 hidden sm:block">
+                  <GraduationCap className="w-6 h-6 text-[#E11D48]" />
                 </div>
                 <div>
-                  <span className="text-xs font-mono uppercase text-[#A78BFA]">Undergraduate Degree</span>
+                  <span className="text-xs font-mono uppercase text-[#E11D48]">Undergraduate Degree</span>
                   <h3 className="text-xl sm:text-2xl font-bold text-white mt-1">Adamas University</h3>
-                  <p className="text-sm sm:text-base font-medium text-zinc-200 mt-1">Bachelor of Technology (B.Tech) â€” Computer Science and Engineering (CSE)</p>
-                  <p className="text-xs sm:text-sm text-[#A1A1AA] flex items-center gap-1.5 mt-2"><MapPin className="w-4 h-4 text-[#8B5CF6]" />Kolkata, West Bengal, India</p>
+                  <p className="text-sm sm:text-base font-medium text-zinc-200 mt-1">Bachelor of Technology (B.Tech) — Computer Science and Engineering (CSE)</p>
+                  <p className="text-xs sm:text-sm text-[#A1A1AA] flex items-center gap-1.5 mt-2"><MapPin className="w-4 h-4 text-[#9E1428]" />Kolkata, West Bengal, India</p>
                 </div>
               </div>
-              <span className="px-3.5 py-1.5 rounded-full bg-[#08080D] border border-[#8B5CF6]/35 text-xs font-mono text-[#A78BFA]">Currently Pursuing</span>
+              <span className="px-3.5 py-1.5 rounded-full bg-[#030303] border border-[#9E1428]/35 text-xs font-mono text-[#E11D48]">Currently Pursuing</span>
             </div>
           </div>
         </section>
@@ -895,19 +895,19 @@ export default function App() {
         {/* MILESTONES SECTION */}
         <section id="achievements" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">06 // EXPERIENCE & GROWTH</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Hackathons, Milestones & <span className="text-[#8B5CF6]">Certifications</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">06 // EXPERIENCE & GROWTH</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Hackathons, Milestones & <span className="text-[#9E1428]">Certifications</span></h2>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6">
             {portfolioData.milestones.map((item, idx) => (
-              <div key={idx} className="rounded-2xl bg-[#11111A]/80 border border-white/10 p-6">
+              <div key={idx} className="rounded-2xl bg-[#0A0406]/80 border border-white/10 p-6">
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-mono text-[#A78BFA]"><Award className="w-4 h-4 text-[#8B5CF6]" />{item.type}</span>
-                  <span className="text-[11px] font-mono px-2.5 py-0.5 rounded bg-[#08080D] border border-white/10 text-[#A1A1AA]">{item.editableNote}</span>
+                  <span className="inline-flex items-center gap-1.5 text-xs font-mono text-[#E11D48]"><Award className="w-4 h-4 text-[#9E1428]" />{item.type}</span>
+                  <span className="text-[11px] font-mono px-2.5 py-0.5 rounded bg-[#030303] border border-white/10 text-[#A1A1AA]">{item.editableNote}</span>
                 </div>
                 <h3 className="text-lg font-bold text-white">{item.title}</h3>
-                <p className="text-xs text-[#A78BFA] mt-0.5">{item.organization}</p>
+                <p className="text-xs text-[#E11D48] mt-0.5">{item.organization}</p>
                 <p className="text-sm text-[#A1A1AA] mt-3 leading-relaxed">{item.description}</p>
               </div>
             ))}
@@ -917,58 +917,58 @@ export default function App() {
         {/* CONTACT SECTION */}
         <section id="contact" className="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
           <div className="mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A78BFA]">07 // CONNECT</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Get In <span className="text-[#8B5CF6]">Touch</span></h2>
+            <span className="text-xs font-mono uppercase tracking-widest text-[#E11D48]">07 // CONNECT</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-2">Get In <span className="text-[#9E1428]">Touch</span></h2>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-8">
             <div className="lg:col-span-5 space-y-5">
-              <div className="rounded-2xl bg-[#11111A]/85 border border-[#8B5CF6]/30 p-6 sm:p-8 space-y-6">
+              <div className="rounded-2xl bg-[#0A0406]/85 border border-[#9E1428]/30 p-6 sm:p-8 space-y-6">
                 <div>
                   <h3 className="text-xl font-bold text-white">SK Fardin</h3>
                   <p className="text-sm text-[#A1A1AA] mt-1">Open to project collaborations, hackathons, creative experiments, and tech discussions.</p>
                 </div>
 
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-[#08080D] border border-white/10">
+                  <div className="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-[#030303] border border-white/10">
                     <a href={getGmailComposeUrl("Hello SK Fardin")} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 min-w-0 flex-1">
-                      <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><Mail className="w-4 h-4" /></div>
+                      <div className="p-2.5 rounded-lg bg-[#9E1428]/15 text-[#E11D48]"><Mail className="w-4 h-4" /></div>
                       <div className="min-w-0">
                         <p className="text-[11px] font-mono text-[#A1A1AA]">EMAIL (OPEN GMAIL)</p>
                         <p className="text-sm text-white truncate">{portfolioData.personal.email}</p>
                       </div>
                     </a>
-                    <button type="button" onClick={handleCopyEmail} className="px-2.5 py-1.5 rounded-lg bg-[#11111A] border border-white/10 text-xs font-mono text-[#A78BFA] flex items-center gap-1">
+                    <button type="button" onClick={handleCopyEmail} className="px-2.5 py-1.5 rounded-lg bg-[#0A0406] border border-white/10 text-xs font-mono text-[#E11D48] flex items-center gap-1">
                       {copiedEmail ? <><Check className="w-3.5 h-3.5 text-emerald-400" /><span>Copied</span></> : <><Copy className="w-3.5 h-3.5" /><span>Copy</span></>}
                     </button>
                   </div>
 
-                  <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10">
-                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><Github className="w-4 h-4" /></div>
+                  <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#030303] border border-white/10">
+                    <div className="p-2.5 rounded-lg bg-[#9E1428]/15 text-[#E11D48]"><Github className="w-4 h-4" /></div>
                     <div>
                       <p className="text-[11px] font-mono text-[#A1A1AA]">GITHUB</p>
                       <p className="text-sm text-white">github.com/{portfolioData.personal.githubUsername}</p>
                     </div>
                   </a>
 
-                  <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10">
-                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><Linkedin className="w-4 h-4" /></div>
+                  <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#030303] border border-white/10">
+                    <div className="p-2.5 rounded-lg bg-[#9E1428]/15 text-[#E11D48]"><Linkedin className="w-4 h-4" /></div>
                     <div>
                       <p className="text-[11px] font-mono text-[#A1A1AA]">LINKEDIN</p>
                       <p className="text-sm text-white">in/sk-fardin-a646133bb</p>
                     </div>
                   </a>
 
-                  <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10">
-                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><YoutubeIcon className="w-4 h-4" /></div>
+                  <a href={portfolioData.personal.youtube} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#030303] border border-white/10">
+                    <div className="p-2.5 rounded-lg bg-[#9E1428]/15 text-[#E11D48]"><YoutubeIcon className="w-4 h-4" /></div>
                     <div>
                       <p className="text-[11px] font-mono text-[#A1A1AA]">YOUTUBE</p>
                       <p className="text-sm text-white">youtube.com/@redtemp</p>
                     </div>
                   </a>
 
-                  <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#08080D] border border-white/10 hover:border-[#8B5CF6]/60 transition-all">
-                    <div className="p-2.5 rounded-lg bg-[#8B5CF6]/15 text-[#A78BFA]"><InstagramIcon className="w-4 h-4" /></div>
+                  <a href={portfolioData.personal.instagram} target="_blank" rel="noreferrer" className="flex items-center gap-3.5 p-3.5 rounded-xl bg-[#030303] border border-white/10 hover:border-[#9E1428]/60 transition-all">
+                    <div className="p-2.5 rounded-lg bg-[#9E1428]/15 text-[#E11D48]"><InstagramIcon className="w-4 h-4" /></div>
                     <div>
                       <p className="text-[11px] font-mono text-[#A1A1AA]">INSTAGRAM</p>
                       <p className="text-sm text-white">instagram.com/fard1n</p>
@@ -978,15 +978,15 @@ export default function App() {
               </div>
             </div>
 
-            <div className="lg:col-span-7 rounded-2xl bg-[#11111A]/85 border border-white/10 p-6 sm:p-8">
+            <div className="lg:col-span-7 rounded-2xl bg-[#0A0406]/85 border border-white/10 p-6 sm:p-8">
               <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
               {contactState.submitted ? (
-                <div className="p-6 rounded-xl bg-[#08080D] border border-[#8B5CF6]/40 space-y-3">
+                <div className="p-6 rounded-xl bg-[#030303] border border-[#9E1428]/40 space-y-3">
                   <p className="text-base font-semibold text-white">Gmail Compose Opened!</p>
                   <p className="text-sm text-[#A1A1AA]">Your message is pre-filled for {portfolioData.personal.email}.</p>
                   <div className="flex flex-wrap gap-3">
-                    <a href={getGmailComposeUrl(`Portfolio Message from ${contactState.name || "Visitor"}`, `Name: ${contactState.name}\nEmail: ${contactState.email}\n\nMessage:\n${contactState.message}`)} target="_blank" rel="noreferrer" className="px-4 py-2 rounded-xl bg-[#8B5CF6] text-white text-xs font-semibold">Open Gmail Again</a>
-                    <button type="button" onClick={() => setContactState({ name: "", email: "", message: "", submitted: false })} className="px-4 py-2 rounded-xl bg-[#11111A] border border-white/10 text-xs text-zinc-400">Reset</button>
+                    <a href={getGmailComposeUrl(`Portfolio Message from ${contactState.name || "Visitor"}`, `Name: ${contactState.name}\nEmail: ${contactState.email}\n\nMessage:\n${contactState.message}`)} target="_blank" rel="noreferrer" className="px-4 py-2 rounded-xl bg-[#9E1428] text-white text-xs font-semibold">Open Gmail Again</a>
+                    <button type="button" onClick={() => setContactState({ name: "", email: "", message: "", submitted: false })} className="px-4 py-2 rounded-xl bg-[#0A0406] border border-white/10 text-xs text-zinc-400">Reset</button>
                   </div>
                 </div>
               ) : (
@@ -994,18 +994,18 @@ export default function App() {
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-mono text-[#A1A1AA] mb-1.5">YOUR NAME</label>
-                      <input type="text" required value={contactState.name} onChange={(e) => setContactState({ ...contactState, name: e.target.value })} placeholder="Enter your name" className="w-full px-4 py-3 rounded-xl bg-[#08080D] border border-white/10 focus:border-[#8B5CF6] focus:outline-none text-sm text-white" />
+                      <input type="text" required value={contactState.name} onChange={(e) => setContactState({ ...contactState, name: e.target.value })} placeholder="Enter your name" className="w-full px-4 py-3 rounded-xl bg-[#030303] border border-white/10 focus:border-[#9E1428] focus:outline-none text-sm text-white" />
                     </div>
                     <div>
                       <label className="block text-xs font-mono text-[#A1A1AA] mb-1.5">YOUR EMAIL</label>
-                      <input type="email" required value={contactState.email} onChange={(e) => setContactState({ ...contactState, email: e.target.value })} placeholder="you@example.com" className="w-full px-4 py-3 rounded-xl bg-[#08080D] border border-white/10 focus:border-[#8B5CF6] focus:outline-none text-sm text-white" />
+                      <input type="email" required value={contactState.email} onChange={(e) => setContactState({ ...contactState, email: e.target.value })} placeholder="you@example.com" className="w-full px-4 py-3 rounded-xl bg-[#030303] border border-white/10 focus:border-[#9E1428] focus:outline-none text-sm text-white" />
                     </div>
                   </div>
                   <div>
                     <label className="block text-xs font-mono text-[#A1A1AA] mb-1.5">MESSAGE</label>
-                    <textarea rows={4} required value={contactState.message} onChange={(e) => setContactState({ ...contactState, message: e.target.value })} placeholder="Write your message..." className="w-full px-4 py-3 rounded-xl bg-[#08080D] border border-white/10 focus:border-[#8B5CF6] focus:outline-none text-sm text-white resize-none" />
+                    <textarea rows={4} required value={contactState.message} onChange={(e) => setContactState({ ...contactState, message: e.target.value })} placeholder="Write your message..." className="w-full px-4 py-3 rounded-xl bg-[#030303] border border-white/10 focus:border-[#9E1428] focus:outline-none text-sm text-white resize-none" />
                   </div>
-                  <button type="submit" className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#8B5CF6] to-purple-700 text-white font-semibold text-sm inline-flex items-center gap-2">
+                  <button type="submit" className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#9E1428] to-rose-700 text-white font-semibold text-sm inline-flex items-center gap-2">
                     <span>Send via Gmail</span>
                     <Send className="w-4 h-4" />
                   </button>
@@ -1016,27 +1016,27 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="relative z-10 border-t border-white/10 bg-[#08080D]/90 py-12 px-5 sm:px-8">
+      <footer className="relative z-10 border-t border-white/10 bg-[#030303]/90 py-12 px-5 sm:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <p className="text-sm font-semibold text-white">Designed & Built by SK Fardin</p>
-            <p className="text-xs text-[#A78BFA]">"{portfolioData.personal.finalTagline}"</p>
+            <p className="text-xs text-[#E11D48]">"{portfolioData.personal.finalTagline}"</p>
           </div>
-          <p className="text-xs text-[#A1A1AA]">Â© {new Date().getFullYear()} SK Fardin. All rights reserved.</p>
+          <p className="text-xs text-[#A1A1AA]">© {new Date().getFullYear()} SK Fardin. All rights reserved.</p>
         </div>
       </footer>
 
       {/* LIGHTBOX MODAL FOR PHOTO & GOOGLE DRIVE VIDEO */}
       {activePreview && (
         <div onClick={() => setActivePreview(null)} className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
-          <div onClick={(e) => e.stopPropagation()} className="max-w-3xl w-full rounded-2xl bg-[#11111A] border border-[#8B5CF6]/50 overflow-hidden shadow-[0_0_60px_rgba(139,92,246,0.3)]">
+          <div onClick={(e) => e.stopPropagation()} className="max-w-3xl w-full rounded-2xl bg-[#0A0406] border border-[#9E1428]/50 overflow-hidden shadow-[0_0_60px_rgba(158, 20, 40,0.3)]">
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10">
-              <span className="text-xs font-mono text-[#A78BFA]">{activePreview.tag}</span>
+              <span className="text-xs font-mono text-[#E11D48]">{activePreview.tag}</span>
               <button onClick={() => setActivePreview(null)} className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300">
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="h-[65vh] max-h-[600px] bg-[#08080D]">
+            <div className="h-[65vh] max-h-[600px] bg-[#030303]">
               <CreativeArtVisual item={activePreview} />
             </div>
             <div className="p-6">
