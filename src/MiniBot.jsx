@@ -1,36 +1,13 @@
 import React, { useState, useRef, useEffect } from "react";
 
-const QUICK_CHIPS = ["Projects", "Skills", "Creative Lab", "Education", "Contact"];
-
-function getReply(q) {
-  const t = q.toLowerCase();
-  if (t.includes("hi") || t.includes("hello") || t.includes("hey") || t.includes("ki khobor")) {
-    return "Hey! I'm Fardin's AI Bot. Ask me about SK Fardin's projects, coding skills, Creative Lab (@redtemp), or how to get in touch!";
-  }
-  if (t.includes("project") || t.includes("blind") || t.includes("cozy") || t.includes("jarvis") || t.includes("assistant")) {
-    return "SK Fardin has built: 1) Ultrasonic Blind Stick (ESP32 + hardware sensor prototype), 2) CozyNotes (clean productivity web app), and 3) Python + Gemini AI Desktop/Mobile Assistant. Scroll to the Projects section to see demos!";
-  }
-  if (t.includes("skill") || t.includes("tech") || t.includes("stack") || t.includes("code") || t.includes("language")) {
-    return "Core stack: C++, Python, JavaScript, React, Tailwind CSS, HTML/CSS, Git/GitHub, plus IoT hardware (ESP32/Arduino) and Unreal Engine / Blender for 3D visuals.";
-  }
-  if (t.includes("creative") || t.includes("youtube") || t.includes("redtemp") || t.includes("3d") || t.includes("video") || t.includes("render")) {
-    return "In the Creative Lab, Fardin crafts 3D renders in Unreal Engine & Blender, AI cinematic videos, and music visuals on YouTube (@redtemp) and Instagram (@fard1n).";
-  }
-  if (t.includes("edu") || t.includes("college") || t.includes("university") || t.includes("adamas") || t.includes("study")) {
-    return "SK Fardin is pursuing Computer Science & Engineering at Adamas University, focusing on DSA, OOP in C++, DBMS, and AI-driven software.";
-  }
-  if (t.includes("contact") || t.includes("email") || t.includes("hire") || t.includes("reach") || t.includes("social")) {
-    return "You can connect via the Contact section below, copy his email directly, or message him on Instagram (@fard1n) and LinkedIn!";
-  }
-  return "Good question! You can explore SK Fardin's Projects, Skills, and Creative Lab right here on the page—or tap a quick topic below to ask me directly.";
-}
+const QUICK_CHIPS = ["Projects", "Tech Stack", "Creative Lab", "Education", "Contact"];
 
 export default function MiniBot() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [typing, setTyping] = useState(false);
   const [msgs, setMsgs] = useState([
-    { from: "bot", text: "Beep-boop! I'm Fardin's mini AI bot. Ask me anything about SK Fardin!" }
+    { from: "bot", text: "Hey! I'm Fardin's Gemini-powered AI Bot. Ask me anything about SK Fardin—projects, coding skills, 3D renders, or how to connect!" }
   ]);
   const endRef = useRef(null);
 
@@ -38,44 +15,55 @@ export default function MiniBot() {
     endRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [msgs, typing, open]);
 
-  const send = (text) => {
+  const send = async (text) => {
     const clean = text.trim();
-    if (!clean) return;
-    setMsgs((m) => [...m, { from: "user", text: clean }]);
+    if (!clean || typing) return;
+    const nextMsgs = [...msgs, { from: "user", text: clean }];
+    setMsgs(nextMsgs);
     setInput("");
     setTyping(true);
-    setTimeout(() => {
+
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: clean, history: nextMsgs })
+      });
+      const data = await res.json();
+      setMsgs((m) => [...m, { from: "bot", text: data.reply || "Ask me about Fardin's work!" }]);
+    } catch {
+      setMsgs((m) => [...m, { from: "bot", text: "Network error—please try again!" }]);
+    } finally {
       setTyping(false);
-      setMsgs((m) => [...m, { from: "bot", text: getReply(clean) }]);
-    }, 450);
+    }
   };
 
   return (
     <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end">
       {open && (
-        <div className="mb-3 w-[310px] sm:w-[340px] rounded-2xl bg-[#0A0406]/95 backdrop-blur-xl border border-[#9E1428]/60 shadow-[0_18px_50px_rgba(158,20,40,0.35)] overflow-hidden">
+        <div className="mb-3 w-[310px] sm:w-[345px] rounded-2xl bg-[#0A0406]/95 backdrop-blur-xl border border-[#9E1428]/60 shadow-[0_18px_50px_rgba(158,20,40,0.35)] overflow-hidden">
           <div className="flex items-center justify-between px-4 py-3 bg-gradient-to-r from-[#1A060B] to-[#0A0406] border-b border-white/10">
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#E11D48] animate-pulse" />
               <div>
                 <p className="text-xs font-semibold text-white tracking-wide">FARDIN AI BOT</p>
-                <p className="text-[10px] text-zinc-400">Online • Portfolio Assistant</p>
+                <p className="text-[10px] text-zinc-400">Powered by Gemini AI</p>
               </div>
             </div>
             <button onClick={() => setOpen(false)} className="text-zinc-400 hover:text-white text-sm px-1.5 py-0.5 rounded-lg hover:bg-white/10">✕</button>
           </div>
 
-          <div className="h-64 overflow-y-auto p-3.5 space-y-2.5 text-xs">
+          <div className="h-64 overflow-y-auto no-scrollbar p-3.5 space-y-2.5 text-xs">
             {msgs.map((m, i) => (
               <div key={i} className={`flex ${m.from === "user" ? "justify-end" : "justify-start"}`}>
-                <div className={`max-w-[82%] px-3 py-2 rounded-2xl leading-relaxed ${m.from === "user" ? "bg-[#9E1428] text-white rounded-br-sm" : "bg-[#14060A] border border-white/10 text-zinc-200 rounded-bl-sm"}`}>
+                <div className={`max-w-[84%] px-3 py-2 rounded-2xl leading-relaxed whitespace-pre-wrap ${m.from === "user" ? "bg-[#9E1428] text-white rounded-br-sm" : "bg-[#14060A] border border-white/10 text-zinc-200 rounded-bl-sm"}`}>
                   {m.text}
                 </div>
               </div>
             ))}
             {typing && (
               <div className="flex justify-start">
-                <div className="px-3 py-2 rounded-2xl bg-[#14060A] border border-white/10 text-rose-400 text-xs">•••</div>
+                <div className="px-3 py-2 rounded-2xl bg-[#14060A] border border-white/10 text-rose-400 text-xs animate-pulse">Thinking...</div>
               </div>
             )}
             <div ref={endRef} />
@@ -93,10 +81,10 @@ export default function MiniBot() {
             <input
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about projects, skills..."
+              placeholder="Ask anything about Fardin..."
               className="flex-1 bg-[#120609] border border-white/10 focus:border-[#E11D48] rounded-xl px-3 py-2 text-xs text-white placeholder-zinc-500 outline-none"
             />
-            <button type="submit" className="px-3 py-2 rounded-xl bg-[#9E1428] hover:bg-[#E11D48] text-white text-xs font-medium transition-colors">
+            <button type="submit" disabled={typing} className="px-3 py-2 rounded-xl bg-[#9E1428] hover:bg-[#E11D48] disabled:opacity-50 text-white text-xs font-medium transition-colors">
               Send
             </button>
           </form>

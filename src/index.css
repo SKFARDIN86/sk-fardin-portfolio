@@ -29,3 +29,6 @@
 .bot-float { animation: botFloat 3.4s ease-in-out infinite; }
 .bot-eye { transform-origin: center; animation: botBlink 4s infinite; }
 .bot-ping { transform-origin: center; animation: botPing 2.2s ease-out infinite; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
